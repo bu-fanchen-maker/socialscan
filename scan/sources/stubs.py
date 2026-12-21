@@ -5,6 +5,4 @@ def dataeye():   # Douyin / WeChat mini-game charts. Playwright with DATAEYE_STO
     raise NotImplementedError("port the Chrome flow: 小游戏榜 → 抖音/微信 ranking table → name, rank Δ, creative count")
 def tiktok_creative_center():   # public; trending hashtags in Games + top ads. Playwright.
     print("[tiktok] TODO: https://ads.tiktok.com/business/creativecenter/inspiration/popular/hashtag/pc/en (Games)"); return []
-def sensortower():   # breakout downloads/revenue 30d in midcore genres; ad intel (creative count, spend ramp)
-    if not os.getenv("SENSORTOWER_TOKEN"): print("[sensortower] skipped: no token"); return []
-    raise NotImplementedError
+# sensortower moved to sources/sensortower.py (it now owns the rule-9 link builders).

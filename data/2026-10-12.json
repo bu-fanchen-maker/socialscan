@@ -4162,12 +4162,16 @@
 "top": {
 "platform": "article",
 "label": "Sensor Tower — 30d window 12 Sep–11 Oct 2026",
-"url": "https://app.sensortower.com/"
+"url": "https://app.sensortower.com/overview/69c1f7d73831ea52bb3b6c54?country=CN"
 },
 "more": [
 [
 "Bilibili top clip",
 "https://www.bilibili.com/video/BV1oqpX6TEEw/"
+],
+[
+"App Store",
+"https://apps.apple.com/cn/app/id1614798032"
 ]
 ],
 "curated": true,
@@ -4237,12 +4241,20 @@
 "top": {
 "platform": "article",
 "label": "Sensor Tower — 30d window 12 Sep–11 Oct 2026",
-"url": "https://app.sensortower.com/"
+"url": "https://app.sensortower.com/overview/69722b5232bb7518f63aeb2b?country=US"
 },
 "more": [
 [
 "Bilibili top clip",
 "https://www.bilibili.com/video/BV18tp764En4/"
+],
+[
+"App Store",
+"https://apps.apple.com/us/app/id6780387121"
+],
+[
+"Google Play",
+"https://play.google.com/store/apps/details?id=com.iyagames.flotshelter"
 ]
 ],
 "curated": true,
@@ -4310,9 +4322,18 @@
 "top": {
 "platform": "article",
 "label": "Sensor Tower — 30d window 12 Sep–11 Oct 2026",
-"url": "https://app.sensortower.com/"
+"url": "https://app.sensortower.com/overview/69d74842efa6fec76aceceff?country=US"
 },
-"more": [],
+"more": [
+[
+"App Store",
+"https://apps.apple.com/us/app/id6754979232"
+],
+[
+"Google Play",
+"https://play.google.com/store/apps/details?id=com.bilibili.lumi"
+]
+],
 "curated": true,
 "aaa": false,
 "rating": null,
@@ -4388,12 +4409,16 @@
 "top": {
 "platform": "article",
 "label": "Sensor Tower — 30d window 12 Sep–11 Oct 2026",
-"url": "https://app.sensortower.com/"
+"url": "https://app.sensortower.com/overview/6a94d986a480dad0fba026ee?country=CN"
 },
 "more": [
 [
 "Bilibili top clip",
 "https://www.bilibili.com/video/BV1Yheq6jEmS/"
+],
+[
+"App Store",
+"https://apps.apple.com/cn/app/id6789496517"
 ]
 ],
 "curated": true,
@@ -4470,9 +4495,18 @@
 "top": {
 "platform": "article",
 "label": "Sensor Tower — 30d window 12 Sep–11 Oct 2026",
-"url": "https://app.sensortower.com/"
+"url": "https://app.sensortower.com/overview/6a446e147a607e3026acd669?country=US"
 },
-"more": [],
+"more": [
+[
+"App Store",
+"https://apps.apple.com/us/app/id6755576582"
+],
+[
+"Google Play",
+"https://play.google.com/store/apps/details?id=com.com2usholdings.agwiv.android.google.global.normal"
+]
+],
 "curated": true,
 "aaa": false,
 "rating": null,
@@ -4539,9 +4573,18 @@
 "top": {
 "platform": "article",
 "label": "Sensor Tower — 30d window 12 Sep–11 Oct 2026",
-"url": "https://app.sensortower.com/"
+"url": "https://app.sensortower.com/overview/6a8edd1ab33a6679dbab59dc?country=US"
 },
-"more": [],
+"more": [
+[
+"App Store",
+"https://apps.apple.com/us/app/id6810360917"
+],
+[
+"Google Play",
+"https://play.google.com/store/apps/details?id=steal.an.egg.obbygames"
+]
+],
 "curated": true,
 "aaa": false,
 "rating": null,
@@ -4609,7 +4652,20 @@
 "label": "Edouard_EMB — 4.8k views · 15h ago",
 "url": "https://www.youtube.com/watch?v=apHvSGJieqY"
 },
-"more": [],
+"more": [
+[
+"Sensor Tower app page",
+"https://app.sensortower.com/overview/68d2bf29e5b30e673c78bf7f?country=US"
+],
+[
+"App Store",
+"https://apps.apple.com/us/app/id6742194903"
+],
+[
+"Google Play",
+"https://play.google.com/store/apps/details?id=com.ghostshippublishing.deeprockgalacticsurvivor"
+]
+],
 "curated": true,
 "aaa": false,
 "rating": null,
@@ -4676,7 +4732,20 @@
 "label": "MT Games — 1.1k views · 6d ago",
 "url": "https://www.youtube.com/watch?v=wnYETf2DiRo"
 },
-"more": [],
+"more": [
+[
+"Sensor Tower app page",
+"https://app.sensortower.com/overview/69c4eedd34ffe3de3f94f45b?country=US"
+],
+[
+"App Store",
+"https://apps.apple.com/us/app/id6759914444"
+],
+[
+"Google Play",
+"https://play.google.com/store/apps/details?id=com.madfatcat.privateers"
+]
+],
 "curated": true,
 "aaa": false,
 "rating": null,

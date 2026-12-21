@@ -3,7 +3,7 @@ import sys, yaml, json, re, time
 from dotenv import load_dotenv; load_dotenv()
 from .util import today, days_ago, load_json, save_json, slug, k
 from .model import Card
-from .sources import steam, reddit, roblox, gamediscover, stubs
+from .sources import steam, reddit, roblox, gamediscover, sensortower, stubs
 from . import measure, score, build
 
 def main(argv):
@@ -99,7 +99,7 @@ def main(argv):
         except Exception: pass
 
     # 5. Stubs (skip themselves without creds)
-    for fn in (stubs.dataeye, stubs.sensortower):
+    for fn in (stubs.dataeye, sensortower.harvest):
         try: cards += fn()
         except NotImplementedError as e: print(f"[{fn.__name__}] TODO: {e}")
 
