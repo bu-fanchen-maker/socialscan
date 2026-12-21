@@ -1,17 +1,17 @@
 [
 {
-"id": "steam_4150720",
-"title": "Drunken Goddess Reflux",
-"alias": "Alliance Arts",
+"id": "steam_2694490",
+"title": "Path of Exile 2",
+"alias": "Grinding Gear Games",
 "genre": [
-"Gambling",
-"Anime",
-"Demons"
+"Action RPG",
+"Hack and Slash",
+"RPG"
 ],
 "punch": [
-"Face off in a Russian roulette drinking survival with a demon who'd kill"
+"Path of Exile 2 is a next generation Action RPG from Grinding Gear Games"
 ],
-"released": "2026-12-08",
+"released": "2026-12-11",
 "surfaced": "2026-12-21",
 "platforms": [
 "steam"
@@ -19,18 +19,162 @@
 "region": "Global",
 "media": {
 "kind": "mp4",
-"src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4150720/extras/b1a1b02a76b59f65a767367378c8d125.mp4"
+"src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2694490/extras/b0133caf3b90a0529d57ae1b0ce4d026.mp4"
 },
 "evidence": [
 {
-"t": "13.7k playing now",
+"t": "423.0k playing now",
 "v": "steam"
+},
+{
+"t": "13 YouTube clips · 4.7M views · 7d",
+"v": "yt"
 }
 ],
 "top": {
-"platform": "steam",
-"label": "Steam page · Overwhelmingly Positive",
-"url": "https://store.steampowered.com/app/4150720/"
+"platform": "youtube",
+"label": "gameranx — 777.1k views · 5d ago",
+"url": "https://www.youtube.com/watch?v=s2VfwpHhJN8"
+},
+"more": [],
+"decon": [],
+"tier": "Major",
+"kind": "franchise / sequel / remake",
+"cat": "games",
+"velocity": {
+"total": 0,
+"w7": 0,
+"prev7": 0,
+"m30": 0,
+"desc": "",
+"pct": 0,
+"ccu": 423022
+},
+"yt": {
+"n": 13,
+"sum": 4744933,
+"top": "s2VfwpHhJN8",
+"topViews": 777051
+},
+"bili": null,
+"x": null,
+"reddit": null,
+"score": 11.18,
+"novelty": 2.04,
+"surprise": 4.08,
+"mech": 5.71,
+"eng": 11180,
+"curated": false,
+"aaa": false,
+"rating": 0,
+"dropped": false
+},
+{
+"id": "steam_2272360",
+"title": "Warhammer 40,000: Dawn of War IV",
+"alias": "KING Art",
+"genre": [
+"Strategy",
+"RTS",
+"Co-op"
+],
+"punch": [
+"Return to the RTS series’ roots with deeply satisfying strategy gameplay"
+],
+"released": "2026-12-03",
+"surfaced": "2026-12-21",
+"platforms": [
+"steam"
+],
+"region": "Global",
+"media": {
+"kind": "yt",
+"id": "yhpZywznFVU"
+},
+"evidence": [
+{
+"t": "16.6k playing now",
+"v": "steam"
+},
+{
+"t": "16 YouTube clips · 1.8M views · 7d",
+"v": "yt"
+}
+],
+"top": {
+"platform": "youtube",
+"label": "GameRiot — 644.1k views · 5d ago",
+"url": "https://www.youtube.com/watch?v=yhpZywznFVU"
+},
+"more": [],
+"decon": [],
+"tier": "Major",
+"kind": "franchise / sequel / remake",
+"cat": "games",
+"velocity": {
+"total": 0,
+"w7": 0,
+"prev7": 0,
+"m30": 0,
+"desc": "",
+"pct": 0,
+"ccu": 16624
+},
+"yt": {
+"n": 16,
+"sum": 1756038,
+"top": "yhpZywznFVU",
+"topViews": 644118
+},
+"bili": null,
+"x": null,
+"reddit": null,
+"score": 9.62,
+"novelty": 1.56,
+"surprise": 3.64,
+"mech": 4.78,
+"eng": 9620,
+"curated": false,
+"aaa": false,
+"rating": 0,
+"dropped": false
+},
+{
+"id": "steam_5275590",
+"title": "Dirt Town",
+"alias": "Skyturns",
+"genre": [
+"Simulation",
+"Artificial Intelligence",
+"Multiplayer"
+],
+"punch": [
+"Use incredible physics to create roads by pushing dirt, felling trees, m"
+],
+"released": "2026-12-04",
+"surfaced": "2026-12-21",
+"platforms": [
+"steam"
+],
+"region": "Global",
+"media": {
+"kind": "yt",
+"id": "G2YVHFKFPPc"
+},
+"evidence": [
+{
+"t": "21.2k playing now",
+"v": "steam"
+},
+{
+"t": "18 YouTube clips · 2.1M views · 7d",
+"v": "yt"
+}
+],
+"top": {
+"platform": "youtube",
+"label": "Camodo Gaming — 221.5k views · 6d ago",
+"url": "https://www.youtube.com/watch?v=G2YVHFKFPPc"
 },
 "more": [],
 "decon": [],
@@ -44,78 +188,22 @@
 "m30": 0,
 "desc": "",
 "pct": 0,
-"ccu": 13665
+"ccu": 21161
 },
-"yt": null,
+"yt": {
+"n": 18,
+"sum": 2099933,
+"top": "G2YVHFKFPPc",
+"topViews": 221482
+},
 "bili": null,
 "x": null,
 "reddit": null,
-"score": 3.31,
-"novelty": 2.06,
-"surprise": -0.6,
-"mech": 3.39,
-"eng": 3310,
-"curated": false,
-"aaa": false,
-"rating": 0,
-"dropped": false
-},
-{
-"id": "steam_4530370",
-"title": "Football Manager 27",
-"alias": "Sports Interactive",
-"genre": [
-"Management",
-"Football (Soccer)",
-"Simulation"
-],
-"punch": [
-"Choose the club"
-],
-"released": "2026-11-10",
-"surfaced": "2026-12-21",
-"platforms": [
-"steam"
-],
-"region": "Global",
-"media": {
-"kind": "mp4",
-"src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4530370/extras/9548aad439dec348460080dca696e2de.mp4"
-},
-"evidence": [
-{
-"t": "51.6k playing now",
-"v": "steam"
-}
-],
-"top": {
-"platform": "steam",
-"label": "Steam page · Very Positive",
-"url": "https://store.steampowered.com/app/4530370/"
-},
-"more": [],
-"decon": [],
-"tier": "Major",
-"kind": "new IP",
-"cat": "games",
-"velocity": {
-"total": 0,
-"w7": 0,
-"prev7": 0,
-"m30": 0,
-"desc": "",
-"pct": 0,
-"ccu": 51621
-},
-"yt": null,
-"bili": null,
-"x": null,
-"reddit": null,
-"score": 3.77,
-"novelty": 1.95,
-"surprise": -2.1,
-"mech": 1.46,
-"eng": 3770,
+"score": 9.78,
+"novelty": 2.34,
+"surprise": 5.72,
+"mech": 8.78,
+"eng": 9780,
 "curated": false,
 "aaa": false,
 "rating": 0,
@@ -145,18 +233,22 @@
 },
 "evidence": [
 {
-"t": "13.1k playing now",
+"t": "11.4k playing now",
 "v": "steam"
+},
+{
+"t": "17 YouTube clips · 2.0M views · 7d",
+"v": "yt"
 }
 ],
 "top": {
-"platform": "steam",
-"label": "Steam page · Mostly Positive",
-"url": "https://store.steampowered.com/app/5246700/"
+"platform": "youtube",
+"label": "Defilade-RTS — 329.0k views · 5d ago",
+"url": "https://www.youtube.com/watch?v=6vlQUZA251I"
 },
 "more": [],
 "decon": [],
-"tier": "Major",
+"tier": "Indie",
 "kind": "new IP",
 "cat": "games",
 "velocity": {
@@ -166,59 +258,68 @@
 "m30": 0,
 "desc": "",
 "pct": 0,
-"ccu": 13142
+"ccu": 11406
 },
-"yt": null,
+"yt": {
+"n": 17,
+"sum": 2010710,
+"top": "6vlQUZA251I",
+"topViews": 329010
+},
 "bili": null,
 "x": null,
 "reddit": null,
-"score": 3.29,
-"novelty": 1.58,
-"surprise": -2.1,
-"mech": 1.02,
-"eng": 3290,
+"score": 9.55,
+"novelty": 1.54,
+"surprise": 5.7,
+"mech": 7.81,
+"eng": 9550,
 "curated": false,
 "aaa": false,
 "rating": 0,
 "dropped": false
 },
 {
-"id": "steam_2272360",
-"title": "Warhammer 40,000: Dawn of War IV",
-"alias": "KING Art",
+"id": "steam_4150720",
+"title": "Drunken Goddess Reflux",
+"alias": "Alliance Arts",
 "genre": [
-"Strategy",
-"RTS",
-"Co-op"
+"Gambling",
+"Anime",
+"Demons"
 ],
 "punch": [
-"Return to the RTS series’ roots with deeply satisfying strategy gameplay"
+"Face off in a Russian roulette drinking survival with a demon who'd kill"
 ],
-"released": "2026-12-03",
+"released": "2026-12-08",
 "surfaced": "2026-12-21",
 "platforms": [
 "steam"
 ],
 "region": "Global",
 "media": {
-"kind": "img",
-"src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/header.jpg"
+"kind": "mp4",
+"src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4150720/extras/b1a1b02a76b59f65a767367378c8d125.mp4"
 },
 "evidence": [
 {
-"t": "21.1k playing now",
+"t": "11.9k playing now",
 "v": "steam"
+},
+{
+"t": "15 YouTube clips · 4.6M views · 7d",
+"v": "yt"
 }
 ],
 "top": {
-"platform": "steam",
-"label": "Steam page · Mostly Positive",
-"url": "https://store.steampowered.com/app/2272360/"
+"platform": "youtube",
+"label": "Clipper for Flat Vtubers — 869.9k views · 4d ago",
+"url": "https://www.youtube.com/watch?v=QNti3oGSlrE"
 },
 "more": [],
 "decon": [],
-"tier": "Major",
-"kind": "franchise / sequel / remake",
+"tier": "Indie",
+"kind": "new IP",
 "cat": "games",
 "velocity": {
 "total": 0,
@@ -227,17 +328,22 @@
 "m30": 0,
 "desc": "",
 "pct": 0,
-"ccu": 21085
+"ccu": 11912
 },
-"yt": null,
+"yt": {
+"n": 15,
+"sum": 4599275,
+"top": "QNti3oGSlrE",
+"topViews": 869875
+},
 "bili": null,
 "x": null,
 "reddit": null,
-"score": 3.46,
-"novelty": 1.56,
-"surprise": -2.6,
-"mech": -0.21,
-"eng": 3460,
+"score": 9.92,
+"novelty": 2.14,
+"surprise": 6.06,
+"mech": 8.82,
+"eng": 9920,
 "curated": false,
 "aaa": false,
 "rating": 0,
@@ -267,18 +373,22 @@
 },
 "evidence": [
 {
-"t": "8.5k playing now",
+"t": "7.8k playing now",
 "v": "steam"
+},
+{
+"t": "19 YouTube clips · 568.1k views · 7d",
+"v": "yt"
 }
 ],
 "top": {
-"platform": "steam",
-"label": "Steam page · Very Positive",
-"url": "https://store.steampowered.com/app/3797790/"
+"platform": "youtube",
+"label": "Drae — 128.9k views · 3d ago",
+"url": "https://www.youtube.com/watch?v=B7l4hUHu46g"
 },
 "more": [],
 "decon": [],
-"tier": "Major",
+"tier": "Indie",
 "kind": "new IP",
 "cat": "games",
 "velocity": {
@@ -288,35 +398,40 @@
 "m30": 0,
 "desc": "",
 "pct": 0,
-"ccu": 8518
+"ccu": 7824
 },
-"yt": null,
+"yt": {
+"n": 19,
+"sum": 568078,
+"top": "B7l4hUHu46g",
+"topViews": 128883
+},
 "bili": null,
 "x": null,
 "reddit": null,
-"score": 3.14,
-"novelty": 2.2,
-"surprise": -2.1,
-"mech": 1.76,
-"eng": 3140,
+"score": 8.87,
+"novelty": 2.24,
+"surprise": 5.15,
+"mech": 8.21,
+"eng": 8870,
 "curated": false,
 "aaa": false,
 "rating": 0,
 "dropped": false
 },
 {
-"id": "steam_5589670",
-"title": "Stuck On Me",
-"alias": "Flintfeather",
+"id": "steam_2870790",
+"title": "Dumpster Gang",
+"alias": "Coyote House Games",
 "genre": [
-"Party Game",
-"Social Deduction",
-"Multiplayer"
+"Multiplayer",
+"Online Co-Op",
+"Funny"
 ],
 "punch": [
-"Everyone at the table can see the card stuck on your forehead"
+"Play as a gang of mischievous raccoons in this chaotic co-op sandbox for"
 ],
-"released": "2026-12-10",
+"released": "2026-12-03",
 "surfaced": "2026-12-21",
 "platforms": [
 "steam"
@@ -324,22 +439,26 @@
 "region": "Global",
 "media": {
 "kind": "mp4",
-"src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5589670/extras/9657c67a6517e4318cf9b10ce804f88f.mp4"
+"src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2870790/extras/7e76784ac0b40a5fdba051152c19f51d.mp4"
 },
 "evidence": [
 {
-"t": "879 playing now",
+"t": "2.7k playing now",
 "v": "steam"
+},
+{
+"t": "12 YouTube clips · 840.1k views · 7d",
+"v": "yt"
 }
 ],
 "top": {
-"platform": "steam",
-"label": "Steam page · Very Positive",
-"url": "https://store.steampowered.com/app/5589670/"
+"platform": "youtube",
+"label": "Mateus Erd Games and 2 more — 163.9k views · 6d ago",
+"url": "https://www.youtube.com/watch?v=13FcjnbZOMk"
 },
 "more": [],
 "decon": [],
-"tier": "Major",
+"tier": "Indie",
 "kind": "new IP",
 "cat": "games",
 "velocity": {
@@ -349,17 +468,582 @@
 "m30": 0,
 "desc": "",
 "pct": 0,
-"ccu": 879
+"ccu": 2730
 },
-"yt": null,
+"yt": {
+"n": 12,
+"sum": 840105,
+"top": "13FcjnbZOMk",
+"topViews": 163906
+},
 "bili": null,
 "x": null,
 "reddit": null,
-"score": 2.36,
-"novelty": 2.42,
-"surprise": -2.1,
-"mech": 2.02,
-"eng": 2360,
+"score": 8.67,
+"novelty": 2.22,
+"surprise": 5.32,
+"mech": 8.32,
+"eng": 8670,
+"curated": false,
+"aaa": false,
+"rating": 0,
+"dropped": false
+},
+{
+"id": "steam_5533400",
+"title": "Dropnauts",
+"alias": "KAL Foundry",
+"genre": [
+"Strategy",
+"Colony Sim",
+"Space Sim"
+],
+"punch": [
+"Land a squad, hold the pad, and watch a colony grow around it"
+],
+"released": "2026-12-14",
+"surfaced": "2026-12-21",
+"platforms": [
+"steam"
+],
+"region": "Global",
+"media": {
+"kind": "mp4",
+"src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5533400/extras/3cea655f396d5c252c34922872584be5.mp4"
+},
+"evidence": [
+{
+"t": "955 playing now",
+"v": "steam"
+},
+{
+"t": "19 YouTube clips · 177.7k views · 7d",
+"v": "yt"
+}
+],
+"top": {
+"platform": "youtube",
+"label": "The Not So Great General — 34.2k views · 2d ago",
+"url": "https://www.youtube.com/watch?v=YsDVzRVELy0"
+},
+"more": [],
+"decon": [],
+"tier": "Indie",
+"kind": "new IP",
+"cat": "games",
+"velocity": {
+"total": 0,
+"w7": 0,
+"prev7": 0,
+"m30": 0,
+"desc": "",
+"pct": 0,
+"ccu": 955
+},
+"yt": {
+"n": 19,
+"sum": 177663,
+"top": "YsDVzRVELy0",
+"topViews": 34153
+},
+"bili": null,
+"x": null,
+"reddit": null,
+"score": 7.63,
+"novelty": 1.72,
+"surprise": 4.65,
+"mech": 7.18,
+"eng": 7630,
+"curated": false,
+"aaa": false,
+"rating": 0,
+"dropped": false
+},
+{
+"id": "steam_2784470",
+"title": "9 Kings",
+"alias": "Sad Socket",
+"genre": [
+"Strategy",
+"Roguelike",
+"RPG"
+],
+"punch": [
+"A fast-paced roguelike kingdom builder"
+],
+"released": "2026-11-12",
+"surfaced": "2026-12-21",
+"platforms": [
+"steam"
+],
+"region": "Global",
+"media": {
+"kind": "mp4",
+"src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2784470/extras/93e9be564e82b92d8635ae5c02b1315b.mp4"
+},
+"evidence": [
+{
+"t": "1.6k playing now",
+"v": "steam"
+},
+{
+"t": "17 YouTube clips · 29.1k views · 7d",
+"v": "yt"
+}
+],
+"top": {
+"platform": "youtube",
+"label": "Phurm  — 4.5k views · 3d ago",
+"url": "https://www.youtube.com/watch?v=HM_h2S3kWsA"
+},
+"more": [],
+"decon": [],
+"tier": "Indie",
+"kind": "new IP",
+"cat": "games",
+"velocity": {
+"total": 0,
+"w7": 0,
+"prev7": 0,
+"m30": 0,
+"desc": "",
+"pct": 0,
+"ccu": 1560
+},
+"yt": {
+"n": 17,
+"sum": 29108,
+"top": "HM_h2S3kWsA",
+"topViews": 4470
+},
+"bili": null,
+"x": null,
+"reddit": null,
+"score": 7.02,
+"novelty": 1.45,
+"surprise": 3.86,
+"mech": 6.23,
+"eng": 7020,
+"curated": false,
+"aaa": false,
+"rating": 0,
+"dropped": false
+},
+{
+"id": "steam_3669620",
+"title": "Warhammer Survivors",
+"alias": "Auroch Digital",
+"genre": [
+"Bullet Heaven",
+"Action",
+"Roguelike"
+],
+"punch": [
+"Warhammer Survivors is the official grim and dark bullet-heaven game fro"
+],
+"released": "2026-11-10",
+"surfaced": "2026-12-21",
+"platforms": [
+"steam"
+],
+"region": "Global",
+"media": {
+"kind": "mp4",
+"src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3669620/extras/5fa0e465d71875a81a032d83b4cd97d9.mp4"
+},
+"evidence": [
+{
+"t": "1.9k playing now",
+"v": "steam"
+},
+{
+"t": "15 YouTube clips · 36.4k views · 7d",
+"v": "yt"
+}
+],
+"top": {
+"platform": "youtube",
+"label": "Matt Deegz — 10.2k views · 5d ago",
+"url": "https://www.youtube.com/watch?v=OrpJZvTHF9k"
+},
+"more": [],
+"decon": [],
+"tier": "Indie",
+"kind": "new IP",
+"cat": "games",
+"velocity": {
+"total": 0,
+"w7": 0,
+"prev7": 0,
+"m30": 0,
+"desc": "",
+"pct": 0,
+"ccu": 1921
+},
+"yt": {
+"n": 15,
+"sum": 36378,
+"top": "OrpJZvTHF9k",
+"topViews": 10183
+},
+"bili": null,
+"x": null,
+"reddit": null,
+"score": 7.19,
+"novelty": 2.12,
+"surprise": 3.96,
+"mech": 7.11,
+"eng": 7190,
+"curated": false,
+"aaa": false,
+"rating": 0,
+"dropped": false
+},
+{
+"id": "steam_2659460",
+"title": "Blood of Rome",
+"alias": "Pixelatus",
+"genre": [
+"Bullet Heaven",
+"Roguelite",
+"Action Roguelike"
+],
+"punch": [
+"Lead a Roman legion through enemy hordes in a survivors-like where every"
+],
+"released": "2026-12-08",
+"surfaced": "2026-12-21",
+"platforms": [
+"steam"
+],
+"region": "Global",
+"media": {
+"kind": "mp4",
+"src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2659460/extras/84ebbef29261138cb2d18e99e8055a99.mp4"
+},
+"evidence": [
+{
+"t": "502 playing now",
+"v": "steam"
+},
+{
+"t": "17 YouTube clips · 351.1k views · 7d",
+"v": "yt"
+}
+],
+"top": {
+"platform": "youtube",
+"label": "Gohjoe — 113.9k views · 4d ago",
+"url": "https://www.youtube.com/watch?v=ZECAZL5TVlw"
+},
+"more": [],
+"decon": [],
+"tier": "Indie",
+"kind": "new IP",
+"cat": "games",
+"velocity": {
+"total": 0,
+"w7": 0,
+"prev7": 0,
+"m30": 0,
+"desc": "",
+"pct": 0,
+"ccu": 502
+},
+"yt": {
+"n": 17,
+"sum": 351067,
+"top": "ZECAZL5TVlw",
+"topViews": 113865
+},
+"bili": null,
+"x": null,
+"reddit": null,
+"score": 7.71,
+"novelty": 2.15,
+"surprise": 4.95,
+"mech": 7.94,
+"eng": 7710,
+"curated": false,
+"aaa": false,
+"rating": 0,
+"dropped": false
+},
+{
+"id": "steam_3739580",
+"title": "KORRIDOR",
+"alias": "TinyToad",
+"genre": [
+"Action Roguelike",
+"Arcade",
+"Bullet Heaven"
+],
+"punch": [
+"Fight off hordes of demons in this unforgiving gates shooter!"
+],
+"released": "2026-11-18",
+"surfaced": "2026-12-21",
+"platforms": [
+"steam"
+],
+"region": "Global",
+"media": {
+"kind": "mp4",
+"src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3739580/extras/fcfb6e955b30df1153c3de6f6fd3a085.mp4"
+},
+"evidence": [
+{
+"t": "661 playing now",
+"v": "steam"
+},
+{
+"t": "18 YouTube clips · 432.6k views · 7d",
+"v": "yt"
+}
+],
+"top": {
+"platform": "youtube",
+"label": "Disruptor — 94.7k views · 6d ago",
+"url": "https://www.youtube.com/watch?v=_il5glh-gAU"
+},
+"more": [],
+"decon": [],
+"tier": "Indie",
+"kind": "new IP",
+"cat": "games",
+"velocity": {
+"total": 0,
+"w7": 0,
+"prev7": 0,
+"m30": 0,
+"desc": "",
+"pct": 0,
+"ccu": 661
+},
+"yt": {
+"n": 18,
+"sum": 432571,
+"top": "_il5glh-gAU",
+"topViews": 94697
+},
+"bili": null,
+"x": null,
+"reddit": null,
+"score": 7.89,
+"novelty": 2.32,
+"surprise": 5.04,
+"mech": 8.22,
+"eng": 7890,
+"curated": false,
+"aaa": false,
+"rating": 0,
+"dropped": false
+},
+{
+"id": "steam_5185890",
+"title": "Zombies Aren't Real",
+"alias": "Jogamedev",
+"genre": [
+"Strategy",
+"Tower Defense",
+"Outbreak Sim"
+],
+"punch": [
+"Zombies Aren't Real is a horde-defense, strategy game where you deploy m"
+],
+"released": "2026-11-13",
+"surfaced": "2026-12-21",
+"platforms": [
+"steam"
+],
+"region": "Global",
+"media": {
+"kind": "mp4",
+"src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5185890/extras/2e8499a69f76bb3942bf90153ad10a2b.mp4"
+},
+"evidence": [
+{
+"t": "2.3k playing now",
+"v": "steam"
+},
+{
+"t": "17 YouTube clips · 1.3M views · 7d",
+"v": "yt"
+}
+],
+"top": {
+"platform": "youtube",
+"label": "The Spiffing Brit — 1.1M views · 3d ago",
+"url": "https://www.youtube.com/watch?v=c1_tonibU_A"
+},
+"more": [],
+"decon": [],
+"tier": "Indie",
+"kind": "new IP",
+"cat": "games",
+"velocity": {
+"total": 0,
+"w7": 0,
+"prev7": 0,
+"m30": 0,
+"desc": "",
+"pct": 0,
+"ccu": 2280
+},
+"yt": {
+"n": 17,
+"sum": 1335266,
+"top": "c1_tonibU_A",
+"topViews": 1101433
+},
+"bili": null,
+"x": null,
+"reddit": null,
+"score": 8.81,
+"novelty": 1.58,
+"surprise": 5.53,
+"mech": 7.72,
+"eng": 8810,
+"curated": false,
+"aaa": false,
+"rating": 0,
+"dropped": false
+},
+{
+"id": "steam_4984400",
+"title": "Towers of Babble",
+"alias": "Everybody House Games",
+"genre": [
+"Tower Defense",
+"Word Game",
+"Strategy"
+],
+"punch": [
+"Word Game Tower Defense"
+],
+"released": "2026-11-10",
+"surfaced": "2026-12-21",
+"platforms": [
+"steam"
+],
+"region": "Global",
+"media": {
+"kind": "mp4",
+"src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4984400/extras/e2b11b1d4fc0d2439fa9d9c4098b86bd.mp4"
+},
+"evidence": [
+{
+"t": "3.9k playing now",
+"v": "steam"
+},
+{
+"t": "14 YouTube clips · 785.3k views · 7d",
+"v": "yt"
+}
+],
+"top": {
+"platform": "youtube",
+"label": "Northernlion — 125.7k views · 5d ago",
+"url": "https://www.youtube.com/watch?v=09napj8hR5M"
+},
+"more": [],
+"decon": [],
+"tier": "Indie",
+"kind": "new IP",
+"cat": "games",
+"velocity": {
+"total": 0,
+"w7": 0,
+"prev7": 0,
+"m30": 0,
+"desc": "",
+"pct": 0,
+"ccu": 3925
+},
+"yt": {
+"n": 14,
+"sum": 785321,
+"top": "09napj8hR5M",
+"topViews": 125701
+},
+"bili": null,
+"x": null,
+"reddit": null,
+"score": 8.77,
+"novelty": 1.48,
+"surprise": 5.3,
+"mech": 7.42,
+"eng": 8770,
+"curated": false,
+"aaa": false,
+"rating": 0,
+"dropped": false
+},
+{
+"id": "steam_4618570",
+"title": "Booster Pack Heroes",
+"alias": "zup",
+"genre": [
+"Incremental",
+"Auto Battler",
+"Tower Defense"
+],
+"punch": [
+"Rip open booster packs and pull your next foil hero in Booster Pack Hero"
+],
+"released": "2026-11-10",
+"surfaced": "2026-12-21",
+"platforms": [
+"steam"
+],
+"region": "Global",
+"media": {
+"kind": "mp4",
+"src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4618570/extras/3dcd4d4aef1caed60c150fda2be5e1b0.mp4"
+},
+"evidence": [
+{
+"t": "998 playing now",
+"v": "steam"
+},
+{
+"t": "7 YouTube clips · 202.7k views · 7d",
+"v": "yt"
+}
+],
+"top": {
+"platform": "youtube",
+"label": "knekroTV — 90.3k views · 4d ago",
+"url": "https://www.youtube.com/watch?v=bbSji1Nf-Ho"
+},
+"more": [],
+"decon": [],
+"tier": "Indie",
+"kind": "new IP",
+"cat": "games",
+"velocity": {
+"total": 0,
+"w7": 0,
+"prev7": 0,
+"m30": 0,
+"desc": "",
+"pct": 0,
+"ccu": 998
+},
+"yt": {
+"n": 7,
+"sum": 202676,
+"top": "bbSji1Nf-Ho",
+"topViews": 90322
+},
+"bili": null,
+"x": null,
+"reddit": null,
+"score": 7.71,
+"novelty": 1.66,
+"surprise": 4.71,
+"mech": 7.16,
+"eng": 7710,
 "curated": false,
 "aaa": false,
 "rating": 0,
@@ -391,134 +1075,16 @@
 {
 "t": "1.5k playing now",
 "v": "steam"
+},
+{
+"t": "12 YouTube clips · 141.9k views · 7d",
+"v": "yt"
 }
 ],
 "top": {
-"platform": "steam",
-"label": "Steam page · Very Positive",
-"url": "https://store.steampowered.com/app/4459590/"
-},
-"more": [],
-"decon": [],
-"tier": "Major",
-"kind": "new IP",
-"cat": "games",
-"velocity": {
-"total": 0,
-"w7": 0,
-"prev7": 0,
-"m30": 0,
-"desc": "",
-"pct": 0,
-"ccu": 1522
-},
-"yt": null,
-"bili": null,
-"x": null,
-"reddit": null,
-"score": 2.55,
-"novelty": 2.23,
-"surprise": -2.1,
-"mech": 1.8,
-"eng": 2550,
-"curated": false,
-"aaa": false,
-"rating": 0,
-"dropped": false
-},
-{
-"id": "steam_5533400",
-"title": "Dropnauts",
-"alias": "KAL Foundry",
-"genre": [
-"Strategy",
-"Colony Sim",
-"Space Sim"
-],
-"punch": [
-"Land a squad, hold the pad, and watch a colony grow around it"
-],
-"released": "2026-12-14",
-"surfaced": "2026-12-21",
-"platforms": [
-"steam"
-],
-"region": "Global",
-"media": {
-"kind": "mp4",
-"src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5533400/extras/3cea655f396d5c252c34922872584be5.mp4"
-},
-"evidence": [
-{
-"t": "1.0k playing now",
-"v": "steam"
-}
-],
-"top": {
-"platform": "steam",
-"label": "Steam page · Mostly Positive",
-"url": "https://store.steampowered.com/app/5533400/"
-},
-"more": [],
-"decon": [],
-"tier": "Major",
-"kind": "new IP",
-"cat": "games",
-"velocity": {
-"total": 0,
-"w7": 0,
-"prev7": 0,
-"m30": 0,
-"desc": "",
-"pct": 0,
-"ccu": 1030
-},
-"yt": null,
-"bili": null,
-"x": null,
-"reddit": null,
-"score": 2.41,
-"novelty": 1.77,
-"surprise": -2.1,
-"mech": 1.24,
-"eng": 2410,
-"curated": false,
-"aaa": false,
-"rating": 0,
-"dropped": false
-},
-{
-"id": "steam_3669620",
-"title": "Warhammer Survivors",
-"alias": "Auroch Digital",
-"genre": [
-"Bullet Heaven",
-"Action",
-"Roguelike"
-],
-"punch": [
-"Warhammer Survivors is the official grim and dark bullet-heaven game fro"
-],
-"released": "2026-11-10",
-"surfaced": "2026-12-21",
-"platforms": [
-"steam"
-],
-"region": "Global",
-"media": {
-"kind": "mp4",
-"src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3669620/extras/5fa0e465d71875a81a032d83b4cd97d9.mp4"
-},
-"evidence": [
-{
-"t": "2.3k playing now",
-"v": "steam"
-}
-],
-"top": {
-"platform": "steam",
-"label": "Steam page · Very Positive",
-"url": "https://store.steampowered.com/app/3669620/"
+"platform": "youtube",
+"label": "けそポテト — 34.3k views · 2d ago",
+"url": "https://www.youtube.com/watch?v=ZZncFfPSGJc"
 },
 "more": [],
 "decon": [],
@@ -532,261 +1098,22 @@
 "m30": 0,
 "desc": "",
 "pct": 0,
-"ccu": 2309
+"ccu": 1474
 },
-"yt": null,
+"yt": {
+"n": 12,
+"sum": 141888,
+"top": "ZZncFfPSGJc",
+"topViews": 34310
+},
 "bili": null,
 "x": null,
 "reddit": null,
-"score": 2.69,
-"novelty": 2.08,
-"surprise": -0.6,
-"mech": 3.42,
-"eng": 2690,
-"curated": false,
-"aaa": false,
-"rating": 0,
-"dropped": false
-},
-{
-"id": "steam_2659460",
-"title": "Blood of Rome",
-"alias": "Pixelatus",
-"genre": [
-"Bullet Heaven",
-"Roguelite",
-"Action Roguelike"
-],
-"punch": [
-"Lead a Roman legion through enemy hordes in a survivors-like where every"
-],
-"released": "2026-12-08",
-"surfaced": "2026-12-21",
-"platforms": [
-"steam"
-],
-"region": "Global",
-"media": {
-"kind": "mp4",
-"src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2659460/extras/84ebbef29261138cb2d18e99e8055a99.mp4"
-},
-"evidence": [
-{
-"t": "600 playing now",
-"v": "steam"
-}
-],
-"top": {
-"platform": "steam",
-"label": "Steam page · Very Positive",
-"url": "https://store.steampowered.com/app/2659460/"
-},
-"more": [],
-"decon": [],
-"tier": "Major",
-"kind": "new IP",
-"cat": "games",
-"velocity": {
-"total": 0,
-"w7": 0,
-"prev7": 0,
-"m30": 0,
-"desc": "",
-"pct": 0,
-"ccu": 600
-},
-"yt": null,
-"bili": null,
-"x": null,
-"reddit": null,
-"score": 2.22,
-"novelty": 2.02,
-"surprise": -2.1,
-"mech": 1.54,
-"eng": 2220,
-"curated": false,
-"aaa": false,
-"rating": 0,
-"dropped": false
-},
-{
-"id": "steam_2784470",
-"title": "9 Kings",
-"alias": "Sad Socket",
-"genre": [
-"Strategy",
-"Roguelike",
-"RPG"
-],
-"punch": [
-"A fast-paced roguelike kingdom builder"
-],
-"released": "2026-11-12",
-"surfaced": "2026-12-21",
-"platforms": [
-"steam"
-],
-"region": "Global",
-"media": {
-"kind": "mp4",
-"src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2784470/extras/93e9be564e82b92d8635ae5c02b1315b.mp4"
-},
-"evidence": [
-{
-"t": "1.8k playing now",
-"v": "steam"
-}
-],
-"top": {
-"platform": "steam",
-"label": "Steam page · Very Positive",
-"url": "https://store.steampowered.com/app/2784470/"
-},
-"more": [],
-"decon": [],
-"tier": "Major",
-"kind": "new IP",
-"cat": "games",
-"velocity": {
-"total": 0,
-"w7": 0,
-"prev7": 0,
-"m30": 0,
-"desc": "",
-"pct": 0,
-"ccu": 1755
-},
-"yt": null,
-"bili": null,
-"x": null,
-"reddit": null,
-"score": 2.6,
-"novelty": 1.41,
-"surprise": -2.1,
-"mech": 0.81,
-"eng": 2600,
-"curated": false,
-"aaa": false,
-"rating": 0,
-"dropped": false
-},
-{
-"id": "steam_5185890",
-"title": "Zombies Aren't Real",
-"alias": "Jogamedev",
-"genre": [
-"Strategy",
-"Tower Defense",
-"Outbreak Sim"
-],
-"punch": [
-"Zombies Aren't Real is a horde-defense, strategy game where you deploy m"
-],
-"released": "2026-11-13",
-"surfaced": "2026-12-21",
-"platforms": [
-"steam"
-],
-"region": "Global",
-"media": {
-"kind": "mp4",
-"src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5185890/extras/2e8499a69f76bb3942bf90153ad10a2b.mp4"
-},
-"evidence": [
-{
-"t": "2.6k playing now",
-"v": "steam"
-}
-],
-"top": {
-"platform": "steam",
-"label": "Steam page · Overwhelmingly Positive",
-"url": "https://store.steampowered.com/app/5185890/"
-},
-"more": [],
-"decon": [],
-"tier": "Major",
-"kind": "new IP",
-"cat": "games",
-"velocity": {
-"total": 0,
-"w7": 0,
-"prev7": 0,
-"m30": 0,
-"desc": "",
-"pct": 0,
-"ccu": 2560
-},
-"yt": null,
-"bili": null,
-"x": null,
-"reddit": null,
-"score": 2.73,
-"novelty": 1.56,
-"surprise": -2.1,
-"mech": 0.99,
-"eng": 2730,
-"curated": false,
-"aaa": false,
-"rating": 0,
-"dropped": false
-},
-{
-"id": "steam_4618570",
-"title": "Booster Pack Heroes",
-"alias": "zup",
-"genre": [
-"Incremental",
-"Auto Battler",
-"Tower Defense"
-],
-"punch": [
-"Rip open booster packs and pull your next foil hero in Booster Pack Hero"
-],
-"released": "2026-11-10",
-"surfaced": "2026-12-21",
-"platforms": [
-"steam"
-],
-"region": "Global",
-"media": {
-"kind": "mp4",
-"src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4618570/extras/3dcd4d4aef1caed60c150fda2be5e1b0.mp4"
-},
-"evidence": [
-{
-"t": "1.1k playing now",
-"v": "steam"
-}
-],
-"top": {
-"platform": "steam",
-"label": "Steam page · Overwhelmingly Positive",
-"url": "https://store.steampowered.com/app/4618570/"
-},
-"more": [],
-"decon": [],
-"tier": "Indie",
-"kind": "new IP",
-"cat": "games",
-"velocity": {
-"total": 0,
-"w7": 0,
-"prev7": 0,
-"m30": 0,
-"desc": "",
-"pct": 0,
-"ccu": 1131
-},
-"yt": null,
-"bili": null,
-"x": null,
-"reddit": null,
-"score": 2.44,
-"novelty": 1.67,
-"surprise": -0.6,
-"mech": 2.92,
-"eng": 2440,
+"score": 7.69,
+"novelty": 2.17,
+"surprise": 4.55,
+"mech": 7.64,
+"eng": 7690,
 "curated": false,
 "aaa": false,
 "rating": 0,
@@ -816,14 +1143,18 @@
 },
 "evidence": [
 {
-"t": "648 playing now",
+"t": "574 playing now",
 "v": "steam"
+},
+{
+"t": "13 YouTube clips · 81.1k views · 7d",
+"v": "yt"
 }
 ],
 "top": {
-"platform": "steam",
-"label": "Steam page · Very Positive",
-"url": "https://store.steampowered.com/app/5066010/"
+"platform": "youtube",
+"label": "iLoda — 73.0k views · 3d ago",
+"url": "https://www.youtube.com/watch?v=vGj8CpcZQ5Q"
 },
 "more": [],
 "decon": [],
@@ -837,200 +1168,22 @@
 "m30": 0,
 "desc": "",
 "pct": 0,
-"ccu": 648
+"ccu": 574
 },
-"yt": null,
+"yt": {
+"n": 13,
+"sum": 81129,
+"top": "vGj8CpcZQ5Q",
+"topViews": 72953
+},
 "bili": null,
 "x": null,
 "reddit": null,
-"score": 2.25,
-"novelty": 1.48,
-"surprise": -0.6,
-"mech": 2.7,
-"eng": 2250,
-"curated": false,
-"aaa": false,
-"rating": 0,
-"dropped": false
-},
-{
-"id": "steam_4984400",
-"title": "Towers of Babble",
-"alias": "Everybody House Games",
-"genre": [
-"Tower Defense",
-"Word Game",
-"Strategy"
-],
-"punch": [
-"Word Game Tower Defense"
-],
-"released": "2026-11-10",
-"surfaced": "2026-12-21",
-"platforms": [
-"steam"
-],
-"region": "Global",
-"media": {
-"kind": "mp4",
-"src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4984400/extras/e2b11b1d4fc0d2439fa9d9c4098b86bd.mp4"
-},
-"evidence": [
-{
-"t": "4.1k playing now",
-"v": "steam"
-}
-],
-"top": {
-"platform": "steam",
-"label": "Steam page · Overwhelmingly Positive",
-"url": "https://store.steampowered.com/app/4984400/"
-},
-"more": [],
-"decon": [],
-"tier": "Indie",
-"kind": "new IP",
-"cat": "games",
-"velocity": {
-"total": 0,
-"w7": 0,
-"prev7": 0,
-"m30": 0,
-"desc": "",
-"pct": 0,
-"ccu": 4094
-},
-"yt": null,
-"bili": null,
-"x": null,
-"reddit": null,
-"score": 2.89,
-"novelty": 1.56,
-"surprise": -0.6,
-"mech": 2.79,
-"eng": 2890,
-"curated": false,
-"aaa": false,
-"rating": 0,
-"dropped": false
-},
-{
-"id": "steam_5449680",
-"title": "Mini Legends Idle",
-"alias": "Reysher Games",
-"genre": [
-"Idler",
-"Desktop Companion",
-"Incremental"
-],
-"punch": [
-"A voxel fantasy idle RPG about farming loot, leveling up and refining yo"
-],
-"released": "2026-11-18",
-"surfaced": "2026-12-21",
-"platforms": [
-"steam"
-],
-"region": "Global",
-"media": {
-"kind": "mp4",
-"src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5449680/extras/573841e2ffc07a0f881b2fac73ee9c5a.mp4"
-},
-"evidence": [
-{
-"t": "4.4k playing now",
-"v": "steam"
-}
-],
-"top": {
-"platform": "steam",
-"label": "Steam page · Mostly Negative",
-"url": "https://store.steampowered.com/app/5449680/"
-},
-"more": [],
-"decon": [],
-"tier": "Indie",
-"kind": "new IP",
-"cat": "games",
-"velocity": {
-"total": 0,
-"w7": 0,
-"prev7": 0,
-"m30": 0,
-"desc": "",
-"pct": 0,
-"ccu": 4378
-},
-"yt": null,
-"bili": null,
-"x": null,
-"reddit": null,
-"score": 2.91,
-"novelty": 1.8,
-"surprise": -0.6,
-"mech": 3.08,
-"eng": 2910,
-"curated": false,
-"aaa": false,
-"rating": 0,
-"dropped": false
-},
-{
-"id": "steam_5639130",
-"title": "Dungekon Online",
-"alias": "Clutch Games",
-"genre": [
-"Idler",
-"Desktop Companion",
-"Action RPG"
-],
-"punch": [
-"An idle action RPG that lives at the bottom of your screen"
-],
-"released": "2026-12-11",
-"surfaced": "2026-12-21",
-"platforms": [
-"steam"
-],
-"region": "Global",
-"media": {
-"kind": "img",
-"src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5639130/header.jpg"
-},
-"evidence": [
-{
-"t": "1.8k playing now",
-"v": "steam"
-}
-],
-"top": {
-"platform": "steam",
-"label": "Steam page · Mostly Negative",
-"url": "https://store.steampowered.com/app/5639130/"
-},
-"more": [],
-"decon": [],
-"tier": "Indie",
-"kind": "new IP",
-"cat": "games",
-"velocity": {
-"total": 0,
-"w7": 0,
-"prev7": 0,
-"m30": 0,
-"desc": "",
-"pct": 0,
-"ccu": 1806
-},
-"yt": null,
-"bili": null,
-"x": null,
-"reddit": null,
-"score": 2.61,
-"novelty": 2.1,
-"surprise": -0.6,
-"mech": 3.44,
-"eng": 2610,
+"score": 7.12,
+"novelty": 1.31,
+"surprise": 4.31,
+"mech": 6.42,
+"eng": 7120,
 "curated": false,
 "aaa": false,
 "rating": 0,
@@ -1060,18 +1213,22 @@
 },
 "evidence": [
 {
-"t": "701 playing now",
+"t": "612 playing now",
 "v": "steam"
+},
+{
+"t": "20 YouTube clips · 60.3k views · 7d",
+"v": "yt"
 }
 ],
 "top": {
-"platform": "steam",
-"label": "Steam page · Mostly Positive",
-"url": "https://store.steampowered.com/app/5200620/"
+"platform": "youtube",
+"label": "Goda — 9.7k views · 5d ago",
+"url": "https://www.youtube.com/watch?v=rMZc5T9jmjE"
 },
 "more": [],
 "decon": [],
-"tier": "Major",
+"tier": "Indie",
 "kind": "new IP",
 "cat": "games",
 "velocity": {
@@ -1081,35 +1238,40 @@
 "m30": 0,
 "desc": "",
 "pct": 0,
-"ccu": 701
+"ccu": 612
 },
-"yt": null,
+"yt": {
+"n": 20,
+"sum": 60303,
+"top": "rMZc5T9jmjE",
+"topViews": 9710
+},
 "bili": null,
 "x": null,
 "reddit": null,
-"score": 2.28,
-"novelty": 2.32,
-"surprise": -2.1,
-"mech": 1.9,
-"eng": 2280,
+"score": 7.01,
+"novelty": 2.28,
+"surprise": 4.18,
+"mech": 7.48,
+"eng": 7010,
 "curated": false,
 "aaa": false,
 "rating": 0,
 "dropped": false
 },
 {
-"id": "steam_3218350",
-"title": "Melvor Idle 2: A RuneScape Adventure",
-"alias": "Games by Malcs",
+"id": "steam_4574820",
+"title": "Rejected Draft",
+"alias": "Kuzzi",
 "genre": [
-"Early Access",
-"Idler",
-"RPG"
+"RPG",
+"Incremental",
+"Idler"
 ],
 "punch": [
-"Embark on a brand-new RuneScape idle adventure with Melvor Idle 2"
+"Climb out of the trash and fight your way back to the artist who rejecte"
 ],
-"released": "2026-11-17",
+"released": "2026-11-11",
 "surfaced": "2026-12-21",
 "platforms": [
 "steam"
@@ -1117,23 +1279,23 @@
 "region": "Global",
 "media": {
 "kind": "img",
-"src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3218350/header.jpg"
+"src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4574820/header.jpg"
 },
 "evidence": [
 {
-"t": "22.7k playing now",
+"t": "1.3k playing now",
 "v": "steam"
 }
 ],
 "top": {
 "platform": "steam",
-"label": "Steam page · Overwhelmingly Positive",
-"url": "https://store.steampowered.com/app/3218350/"
+"label": "Steam page · Mostly Positive",
+"url": "https://store.steampowered.com/app/4574820/"
 },
 "more": [],
 "decon": [],
-"tier": "Major",
-"kind": "franchise / sequel / remake",
+"tier": "Indie",
+"kind": "new IP",
 "cat": "games",
 "velocity": {
 "total": 0,
@@ -1142,17 +1304,17 @@
 "m30": 0,
 "desc": "",
 "pct": 0,
-"ccu": 22686
+"ccu": 1338
 },
 "yt": null,
 "bili": null,
 "x": null,
 "reddit": null,
-"score": 3.48,
-"novelty": 1.41,
-"surprise": -2.6,
-"mech": -0.39,
-"eng": 3480,
+"score": 2.5,
+"novelty": 1.33,
+"surprise": -0.6,
+"mech": 2.52,
+"eng": 2500,
 "curated": false,
 "aaa": false,
 "rating": 0,
@@ -1182,14 +1344,18 @@
 },
 "evidence": [
 {
-"t": "2.6k playing now",
+"t": "2.4k playing now",
 "v": "steam"
+},
+{
+"t": "17 YouTube clips · 1.0M views · 7d",
+"v": "yt"
 }
 ],
 "top": {
-"platform": "steam",
-"label": "Steam page · Very Positive",
-"url": "https://store.steampowered.com/app/4738100/"
+"platform": "youtube",
+"label": "ImCade — 247.2k views · 6d ago",
+"url": "https://www.youtube.com/watch?v=e84piaVSdcw"
 },
 "more": [],
 "decon": [],
@@ -1203,17 +1369,92 @@
 "m30": 0,
 "desc": "",
 "pct": 0,
-"ccu": 2625
+"ccu": 2399
 },
-"yt": null,
+"yt": {
+"n": 17,
+"sum": 1020442,
+"top": "e84piaVSdcw",
+"topViews": 247201
+},
 "bili": null,
 "x": null,
 "reddit": null,
-"score": 2.74,
-"novelty": 2.15,
-"surprise": -0.6,
-"mech": 3.5,
-"eng": 2740,
+"score": 8.71,
+"novelty": 2.23,
+"surprise": 5.41,
+"mech": 8.4,
+"eng": 8710,
+"curated": false,
+"aaa": false,
+"rating": 0,
+"dropped": false
+},
+{
+"id": "steam_3399660",
+"title": "Ant Mill Inc",
+"alias": "NorthStarLight",
+"genre": [
+"Simulation",
+"Colony Sim",
+"Incremental"
+],
+"punch": [
+"Feed the nest"
+],
+"released": "2026-12-18",
+"surfaced": "2026-12-21",
+"platforms": [
+"steam"
+],
+"region": "Global",
+"media": {
+"kind": "mp4",
+"src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3399660/extras/170d03ad264fd0b3e10667ae674669bc.mp4"
+},
+"evidence": [
+{
+"t": "398 playing now",
+"v": "steam"
+},
+{
+"t": "10 YouTube clips · 149.1k views · 7d",
+"v": "yt"
+}
+],
+"top": {
+"platform": "youtube",
+"label": "Dr_Horse — 106.3k views · 6d ago",
+"url": "https://www.youtube.com/watch?v=mnkSyQAZido"
+},
+"more": [],
+"decon": [],
+"tier": "Indie",
+"kind": "new IP",
+"cat": "games",
+"velocity": {
+"total": 0,
+"w7": 0,
+"prev7": 0,
+"m30": 0,
+"desc": "",
+"pct": 0,
+"ccu": 398
+},
+"yt": {
+"n": 10,
+"sum": 149138,
+"top": "mnkSyQAZido",
+"topViews": 106328
+},
+"bili": null,
+"x": null,
+"reddit": null,
+"score": 7.25,
+"novelty": 2.16,
+"surprise": 4.57,
+"mech": 7.65,
+"eng": 7250,
 "curated": false,
 "aaa": false,
 "rating": 0,
@@ -1243,14 +1484,18 @@
 },
 "evidence": [
 {
-"t": "1.1k playing now",
+"t": "964 playing now",
 "v": "steam"
+},
+{
+"t": "13 YouTube clips · 470.8k views · 7d",
+"v": "yt"
 }
 ],
 "top": {
-"platform": "steam",
-"label": "Steam page · Overwhelmingly Positive",
-"url": "https://store.steampowered.com/app/5472080/"
+"platform": "youtube",
+"label": "Ray Narvaez Jr — 133.2k views · 3d ago",
+"url": "https://www.youtube.com/watch?v=I7Awl-CCfdw"
 },
 "more": [],
 "decon": [],
@@ -1264,17 +1509,582 @@
 "m30": 0,
 "desc": "",
 "pct": 0,
-"ccu": 1137
+"ccu": 964
 },
-"yt": null,
+"yt": {
+"n": 13,
+"sum": 470770,
+"top": "I7Awl-CCfdw",
+"topViews": 133167
+},
 "bili": null,
 "x": null,
 "reddit": null,
-"score": 2.44,
-"novelty": 1.27,
-"surprise": -0.6,
-"mech": 2.44,
-"eng": 2440,
+"score": 8.06,
+"novelty": 1.21,
+"surprise": 5.07,
+"mech": 6.91,
+"eng": 8060,
+"curated": false,
+"aaa": false,
+"rating": 0,
+"dropped": false
+},
+{
+"id": "steam_3218350",
+"title": "Melvor Idle 2: A RuneScape Adventure",
+"alias": "Games by Malcs",
+"genre": [
+"Early Access",
+"Idler",
+"RPG"
+],
+"punch": [
+"Embark on a brand-new RuneScape idle adventure with Melvor Idle 2"
+],
+"released": "2026-11-17",
+"surfaced": "2026-12-21",
+"platforms": [
+"steam"
+],
+"region": "Global",
+"media": {
+"kind": "yt",
+"id": "8_Yjqdaeoyw"
+},
+"evidence": [
+{
+"t": "21.9k playing now",
+"v": "steam"
+},
+{
+"t": "18 YouTube clips · 2.3k views · 7d",
+"v": "yt"
+}
+],
+"top": {
+"platform": "youtube",
+"label": "Dotin OSRS — 1.7k views · 5d ago",
+"url": "https://www.youtube.com/watch?v=8_Yjqdaeoyw"
+},
+"more": [],
+"decon": [],
+"tier": "Indie",
+"kind": "franchise / sequel / remake",
+"cat": "games",
+"velocity": {
+"total": 0,
+"w7": 0,
+"prev7": 0,
+"m30": 0,
+"desc": "",
+"pct": 0,
+"ccu": 21863
+},
+"yt": {
+"n": 18,
+"sum": 2296,
+"top": "8_Yjqdaeoyw",
+"topViews": 1669
+},
+"bili": null,
+"x": null,
+"reddit": null,
+"score": 6.83,
+"novelty": 1.51,
+"surprise": 2.26,
+"mech": 4.22,
+"eng": 6830,
+"curated": false,
+"aaa": false,
+"rating": 0,
+"dropped": false
+},
+{
+"id": "steam_5160800",
+"title": "Find The Needle",
+"alias": "Needless Games",
+"genre": [
+"Early Access",
+"Simulation",
+"Automation"
+],
+"punch": [
+"Find 24 needles in a haystack the size of a mountain"
+],
+"released": "2026-11-06",
+"surfaced": "2026-12-21",
+"platforms": [
+"steam"
+],
+"region": "Global",
+"media": {
+"kind": "mp4",
+"src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5160800/extras/81fc1cd26c8f69a2b59b3d7665f1aaf8.mp4"
+},
+"evidence": [
+{
+"t": "933 playing now",
+"v": "steam"
+},
+{
+"t": "9 YouTube clips · 289.3k views · 7d",
+"v": "yt"
+}
+],
+"top": {
+"platform": "youtube",
+"label": "立川ちゃんねる — 117.1k views · 6d ago",
+"url": "https://www.youtube.com/watch?v=CzH1B9_Nag4"
+},
+"more": [],
+"decon": [],
+"tier": "Indie",
+"kind": "new IP",
+"cat": "games",
+"velocity": {
+"total": 0,
+"w7": 0,
+"prev7": 0,
+"m30": 0,
+"desc": "",
+"pct": 0,
+"ccu": 933
+},
+"yt": {
+"n": 9,
+"sum": 289276,
+"top": "CzH1B9_Nag4",
+"topViews": 117114
+},
+"bili": null,
+"x": null,
+"reddit": null,
+"score": 7.84,
+"novelty": 1.94,
+"surprise": 4.86,
+"mech": 7.62,
+"eng": 7840,
+"curated": false,
+"aaa": false,
+"rating": 0,
+"dropped": false
+},
+{
+"id": "steam_5138990",
+"title": "Unharvest",
+"alias": "SkorpionDev",
+"genre": [
+"Incremental",
+"Idler",
+"Casual"
+],
+"punch": [
+"Drain the life from everything around you in this reverse-farming increm"
+],
+"released": "2026-12-07",
+"surfaced": "2026-12-21",
+"platforms": [
+"steam"
+],
+"region": "Global",
+"media": {
+"kind": "mp4",
+"src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5138990/extras/db7290e4535fc633699f52fce280b9b7.mp4"
+},
+"evidence": [
+{
+"t": "361 playing now",
+"v": "steam"
+},
+{
+"t": "13 YouTube clips · 545.3k views · 7d",
+"v": "yt"
+}
+],
+"top": {
+"platform": "youtube",
+"label": "CaRtOoNz — 221.6k views · 2d ago",
+"url": "https://www.youtube.com/watch?v=z7fXZ0d5N8M"
+},
+"more": [],
+"decon": [],
+"tier": "Indie",
+"kind": "new IP",
+"cat": "games",
+"velocity": {
+"total": 0,
+"w7": 0,
+"prev7": 0,
+"m30": 0,
+"desc": "",
+"pct": 0,
+"ccu": 361
+},
+"yt": {
+"n": 13,
+"sum": 545343,
+"top": "z7fXZ0d5N8M",
+"topViews": 221580
+},
+"bili": null,
+"x": null,
+"reddit": null,
+"score": 7.78,
+"novelty": 1.61,
+"surprise": 5.14,
+"mech": 7.44,
+"eng": 7780,
+"curated": false,
+"aaa": false,
+"rating": 0,
+"dropped": false
+},
+{
+"id": "steam_3498670",
+"title": "Drink the Ocean",
+"alias": "Fizzbox",
+"genre": [
+"Incremental",
+"Idler",
+"Casual"
+],
+"punch": [
+"The World Ocean is 1,335,000,000 km³ of water"
+],
+"released": "2026-12-11",
+"surfaced": "2026-12-21",
+"platforms": [
+"steam"
+],
+"region": "Global",
+"media": {
+"kind": "mp4",
+"src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3498670/extras/80175d35905d7c5f18b8e2ed6a8f5c6d.mp4"
+},
+"evidence": [
+{
+"t": "589 playing now",
+"v": "steam"
+},
+{
+"t": "14 YouTube clips · 5.2M views · 7d",
+"v": "yt"
+}
+],
+"top": {
+"platform": "youtube",
+"label": "Bakirkertenkele31 — 2.4M views · 4d ago",
+"url": "https://www.youtube.com/watch?v=RTbA-HGEnuQ"
+},
+"more": [],
+"decon": [],
+"tier": "Indie",
+"kind": "new IP",
+"cat": "games",
+"velocity": {
+"total": 0,
+"w7": 0,
+"prev7": 0,
+"m30": 0,
+"desc": "",
+"pct": 0,
+"ccu": 589
+},
+"yt": {
+"n": 14,
+"sum": 5211699,
+"top": "RTbA-HGEnuQ",
+"topViews": 2419575
+},
+"bili": null,
+"x": null,
+"reddit": null,
+"score": 8.93,
+"novelty": 1.21,
+"surprise": 6.12,
+"mech": 7.75,
+"eng": 8930,
+"curated": false,
+"aaa": false,
+"rating": 0,
+"dropped": false
+},
+{
+"id": "steam_3454650",
+"title": "BitCraft Online",
+"alias": "Clockwork Laboratories, Inc.",
+"genre": [
+"MMORPG",
+"Open World Survival Craft",
+"Sandbox"
+],
+"punch": [
+"Join thousands of players in a true sandbox MMORPG where every action sh"
+],
+"released": "2026-11-13",
+"surfaced": "2026-12-21",
+"platforms": [
+"steam"
+],
+"region": "Global",
+"media": {
+"kind": "mp4",
+"src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3454650/extras/7f30bd6b8106bf730fdb319e6a1b68cf.mp4"
+},
+"evidence": [
+{
+"t": "1.5k playing now",
+"v": "steam"
+},
+{
+"t": "13 YouTube clips · 4.2k views · 7d",
+"v": "yt"
+}
+],
+"top": {
+"platform": "youtube",
+"label": "Vagrant — 2.7k views · 2d ago",
+"url": "https://www.youtube.com/watch?v=ejCG0A0693s"
+},
+"more": [],
+"decon": [],
+"tier": "Indie",
+"kind": "new IP",
+"cat": "games",
+"velocity": {
+"total": 0,
+"w7": 0,
+"prev7": 0,
+"m30": 0,
+"desc": "",
+"pct": 0,
+"ccu": 1496
+},
+"yt": {
+"n": 13,
+"sum": 4150,
+"top": "ejCG0A0693s",
+"topViews": 2718
+},
+"bili": null,
+"x": null,
+"reddit": null,
+"score": 6.16,
+"novelty": 2.54,
+"surprise": 3.02,
+"mech": 6.86,
+"eng": 6160,
+"curated": false,
+"aaa": false,
+"rating": 0,
+"dropped": false
+},
+{
+"id": "steam_4462830",
+"title": "One Billion Ducks",
+"alias": "Kukatoo",
+"genre": [
+"FPS",
+"Incremental",
+"Creature Collector"
+],
+"punch": [
+"An incremental journey about duck hunting with your canine companions"
+],
+"released": "2026-12-10",
+"surfaced": "2026-12-21",
+"platforms": [
+"steam"
+],
+"region": "Global",
+"media": {
+"kind": "mp4",
+"src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4462830/extras/8beae5200179f31b9fe1c899f3d034e6.mp4"
+},
+"evidence": [
+{
+"t": "57 playing now",
+"v": "steam"
+},
+{
+"t": "16 YouTube clips · 334.1k views · 7d",
+"v": "yt"
+}
+],
+"top": {
+"platform": "youtube",
+"label": "Skoottie — 288.6k views · 6d ago",
+"url": "https://www.youtube.com/watch?v=i67ocuY0__o"
+},
+"more": [],
+"decon": [],
+"tier": "Indie",
+"kind": "new IP",
+"cat": "games",
+"velocity": {
+"total": 0,
+"w7": 0,
+"prev7": 0,
+"m30": 0,
+"desc": "",
+"pct": 0,
+"ccu": 57
+},
+"yt": {
+"n": 16,
+"sum": 334055,
+"top": "i67ocuY0__o",
+"topViews": 288625
+},
+"bili": null,
+"x": null,
+"reddit": null,
+"score": 6.93,
+"novelty": 2.07,
+"surprise": 4.92,
+"mech": 7.82,
+"eng": 6930,
+"curated": false,
+"aaa": false,
+"rating": 0,
+"dropped": false
+},
+{
+"id": "steam_5524610",
+"title": "Goblin Must Clean",
+"alias": "Editmode",
+"genre": [
+"Casual",
+"Simulation",
+"Singleplayer"
+],
+"punch": [
+"An incremental cleaning game in first person"
+],
+"released": "2026-12-06",
+"surfaced": "2026-12-21",
+"platforms": [
+"steam"
+],
+"region": "Global",
+"media": {
+"kind": "mp4",
+"src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5524610/extras/1a1d41f8deea0d0c81aa09cb12f53058.mp4"
+},
+"evidence": [
+{
+"t": "105 playing now",
+"v": "steam"
+},
+{
+"t": "19 YouTube clips · 314.9k views · 7d",
+"v": "yt"
+}
+],
+"top": {
+"platform": "youtube",
+"label": "Willyrex — 131.3k views · 5d ago",
+"url": "https://www.youtube.com/watch?v=jfNIecF4a9Y"
+},
+"more": [],
+"decon": [],
+"tier": "Indie",
+"kind": "new IP",
+"cat": "games",
+"velocity": {
+"total": 0,
+"w7": 0,
+"prev7": 0,
+"m30": 0,
+"desc": "",
+"pct": 0,
+"ccu": 105
+},
+"yt": {
+"n": 19,
+"sum": 314925,
+"top": "jfNIecF4a9Y",
+"topViews": 131303
+},
+"bili": null,
+"x": null,
+"reddit": null,
+"score": 7.12,
+"novelty": 1.98,
+"surprise": 4.9,
+"mech": 7.7,
+"eng": 7120,
+"curated": false,
+"aaa": false,
+"rating": 0,
+"dropped": false
+},
+{
+"id": "steam_5455960",
+"title": "Round and Round Inc.",
+"alias": "Murbong",
+"genre": [
+"Simulation",
+"Casual",
+"Incremental"
+],
+"punch": [
+"A black-and-white incremental game about one revolving door"
+],
+"released": "2026-11-12",
+"surfaced": "2026-12-21",
+"platforms": [
+"steam"
+],
+"region": "Global",
+"media": {
+"kind": "mp4",
+"src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5455960/extras/9da6a28d762c09405e683097bc8e1c8e.mp4"
+},
+"evidence": [
+{
+"t": "105 playing now",
+"v": "steam"
+},
+{
+"t": "13 YouTube clips · 280.6k views · 7d",
+"v": "yt"
+}
+],
+"top": {
+"platform": "youtube",
+"label": "P-Pチャンネル — 144.8k views · Streamed 5d ago",
+"url": "https://www.youtube.com/watch?v=DG6XRS_iSm0"
+},
+"more": [],
+"decon": [],
+"tier": "Indie",
+"kind": "new IP",
+"cat": "games",
+"velocity": {
+"total": 0,
+"w7": 0,
+"prev7": 0,
+"m30": 0,
+"desc": "",
+"pct": 0,
+"ccu": 105
+},
+"yt": {
+"n": 13,
+"sum": 280579,
+"top": "DG6XRS_iSm0",
+"topViews": 144811
+},
+"bili": null,
+"x": null,
+"reddit": null,
+"score": 7.07,
+"novelty": 1.57,
+"surprise": 4.85,
+"mech": 7.16,
+"eng": 7070,
 "curated": false,
 "aaa": false,
 "rating": 0,
@@ -1325,16 +2135,16 @@
 "m30": 0,
 "desc": "",
 "pct": 0,
-"ccu": 2622
+"ccu": 2633
 },
 "yt": null,
 "bili": null,
 "x": null,
 "reddit": null,
 "score": 2.74,
-"novelty": 1.65,
+"novelty": 1.74,
 "surprise": -2.1,
-"mech": 1.1,
+"mech": 1.21,
 "eng": 2740,
 "curated": false,
 "aaa": false,
@@ -1342,321 +2152,16 @@
 "dropped": false
 },
 {
-"id": "steam_3498670",
-"title": "Drink the Ocean",
-"alias": "Fizzbox",
+"id": "steam_5279840",
+"title": "SCRAPSCRAP",
+"alias": "Maison Bap",
 "genre": [
-"Incremental",
-"Idler",
-"Casual"
-],
-"punch": [
-"The World Ocean is 1,335,000,000 km³ of water"
-],
-"released": "2026-12-11",
-"surfaced": "2026-12-21",
-"platforms": [
-"steam"
-],
-"region": "Global",
-"media": {
-"kind": "mp4",
-"src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3498670/extras/80175d35905d7c5f18b8e2ed6a8f5c6d.mp4"
-},
-"evidence": [
-{
-"t": "666 playing now",
-"v": "steam"
-}
-],
-"top": {
-"platform": "steam",
-"label": "Steam page · Mostly Positive",
-"url": "https://store.steampowered.com/app/3498670/"
-},
-"more": [],
-"decon": [],
-"tier": "Indie",
-"kind": "new IP",
-"cat": "games",
-"velocity": {
-"total": 0,
-"w7": 0,
-"prev7": 0,
-"m30": 0,
-"desc": "",
-"pct": 0,
-"ccu": 666
-},
-"yt": null,
-"bili": null,
-"x": null,
-"reddit": null,
-"score": 2.26,
-"novelty": 1.27,
-"surprise": -0.6,
-"mech": 2.44,
-"eng": 2260,
-"curated": false,
-"aaa": false,
-"rating": 0,
-"dropped": false
-},
-{
-"id": "steam_5160800",
-"title": "Find The Needle",
-"alias": "Needless Games",
-"genre": [
-"Early Access",
 "Simulation",
-"Automation"
+"Incremental",
+"Exploration"
 ],
 "punch": [
-"Find 24 needles in a haystack the size of a mountain"
-],
-"released": "2026-11-06",
-"surfaced": "2026-12-21",
-"platforms": [
-"steam"
-],
-"region": "Global",
-"media": {
-"kind": "mp4",
-"src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5160800/extras/81fc1cd26c8f69a2b59b3d7665f1aaf8.mp4"
-},
-"evidence": [
-{
-"t": "1.1k playing now",
-"v": "steam"
-}
-],
-"top": {
-"platform": "steam",
-"label": "Steam page · Very Positive",
-"url": "https://store.steampowered.com/app/5160800/"
-},
-"more": [],
-"decon": [],
-"tier": "Major",
-"kind": "new IP",
-"cat": "games",
-"velocity": {
-"total": 0,
-"w7": 0,
-"prev7": 0,
-"m30": 0,
-"desc": "",
-"pct": 0,
-"ccu": 1117
-},
-"yt": null,
-"bili": null,
-"x": null,
-"reddit": null,
-"score": 2.44,
-"novelty": 2.06,
-"surprise": -2.1,
-"mech": 1.59,
-"eng": 2440,
-"curated": false,
-"aaa": false,
-"rating": 0,
-"dropped": false
-},
-{
-"id": "steam_3454650",
-"title": "BitCraft Online",
-"alias": "Clockwork Laboratories, Inc.",
-"genre": [
-"MMORPG",
-"Open World Survival Craft",
-"Sandbox"
-],
-"punch": [
-"Join thousands of players in a true sandbox MMORPG where every action sh"
-],
-"released": "2026-11-13",
-"surfaced": "2026-12-21",
-"platforms": [
-"steam"
-],
-"region": "Global",
-"media": {
-"kind": "mp4",
-"src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3454650/extras/7f30bd6b8106bf730fdb319e6a1b68cf.mp4"
-},
-"evidence": [
-{
-"t": "1.6k playing now",
-"v": "steam"
-}
-],
-"top": {
-"platform": "steam",
-"label": "Steam page · Mostly Positive",
-"url": "https://store.steampowered.com/app/3454650/"
-},
-"more": [],
-"decon": [],
-"tier": "Major",
-"kind": "new IP",
-"cat": "games",
-"velocity": {
-"total": 0,
-"w7": 0,
-"prev7": 0,
-"m30": 0,
-"desc": "",
-"pct": 0,
-"ccu": 1600
-},
-"yt": null,
-"bili": null,
-"x": null,
-"reddit": null,
-"score": 2.56,
-"novelty": 2.5,
-"surprise": -2.1,
-"mech": 2.12,
-"eng": 2560,
-"curated": false,
-"aaa": false,
-"rating": 0,
-"dropped": false
-},
-{
-"id": "steam_3260140",
-"title": "流亡黯道2",
-"alias": "Grinding Gear Games",
-"genre": [
-"Action",
-"RPG",
-"Action RPG"
-],
-"punch": [
-"Path of Exile 2 is a next generation free-to-play Action RPG from Grindi"
-],
-"released": "2026-12-12",
-"surfaced": "2026-12-21",
-"platforms": [
-"steam"
-],
-"region": "Global",
-"media": {
-"kind": "mp4",
-"src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3260140/extras/b0133caf3b90a0529d57ae1b0ce4d026.mp4"
-},
-"evidence": [
-{
-"t": "1.4k playing now",
-"v": "steam"
-}
-],
-"top": {
-"platform": "steam",
-"label": "Steam page · Mostly Negative",
-"url": "https://store.steampowered.com/app/3260140/"
-},
-"more": [],
-"decon": [],
-"tier": "Major",
-"kind": "new IP",
-"cat": "games",
-"velocity": {
-"total": 0,
-"w7": 0,
-"prev7": 0,
-"m30": 0,
-"desc": "",
-"pct": 0,
-"ccu": 1426
-},
-"yt": null,
-"bili": null,
-"x": null,
-"reddit": null,
-"score": 2.52,
-"novelty": 1.6,
-"surprise": -2.1,
-"mech": 1.04,
-"eng": 2520,
-"curated": false,
-"aaa": false,
-"rating": 0,
-"dropped": false
-},
-{
-"id": "steam_2916700",
-"title": "Attack on Titan 3 / A.O.T. 3",
-"alias": "KOEI TECMO GAMES CO., LTD.",
-"genre": [
-"Action",
-"Anime",
-"Character Customization"
-],
-"punch": [
-"Experience the story from beginning to end in the ultimate culmination o"
-],
-"released": "2026-12-09",
-"surfaced": "2026-12-21",
-"platforms": [
-"steam"
-],
-"region": "Global",
-"media": {
-"kind": "mp4",
-"src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2916700/extras/d2e00fe689cbfbdb9d4e68204af75f1e.mp4"
-},
-"evidence": [
-{
-"t": "2.8k playing now",
-"v": "steam"
-}
-],
-"top": {
-"platform": "steam",
-"label": "Steam page · Mixed",
-"url": "https://store.steampowered.com/app/2916700/"
-},
-"more": [],
-"decon": [],
-"tier": "Major",
-"kind": "franchise / sequel / remake",
-"cat": "games",
-"velocity": {
-"total": 0,
-"w7": 0,
-"prev7": 0,
-"m30": 0,
-"desc": "",
-"pct": 0,
-"ccu": 2751
-},
-"yt": null,
-"bili": null,
-"x": null,
-"reddit": null,
-"score": 2.75,
-"novelty": 1.9,
-"surprise": -2.6,
-"mech": 0.2,
-"eng": 2750,
-"curated": false,
-"aaa": false,
-"rating": 0,
-"dropped": false
-},
-{
-"id": "steam_5460910",
-"title": "Mayday Airways",
-"alias": "Lyngo Games",
-"genre": [
-"Multiplayer",
-"Online Co-Op",
-"Co-op"
-],
-"punch": [
-"Run a tiny, falling-apart airline solo or in co-op with up to 4 players"
+"You're a robot that was left behind to clean up all of humanity's trash"
 ],
 "released": "2026-12-01",
 "surfaced": "2026-12-21",
@@ -1665,80 +2170,23 @@
 ],
 "region": "Global",
 "media": {
-"kind": "mp4",
-"src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5460910/extras/5bdd9bcf7fd7490459ba6b8cdeb72926.mp4"
+"kind": "yt",
+"id": "NzmCEecgq6Y"
 },
 "evidence": [
 {
-"t": "935 playing now",
+"t": "2.2k playing now",
 "v": "steam"
+},
+{
+"t": "15 YouTube clips · 2.2M views · 7d",
+"v": "yt"
 }
 ],
 "top": {
-"platform": "steam",
-"label": "Steam page · Mostly Positive",
-"url": "https://store.steampowered.com/app/5460910/"
-},
-"more": [],
-"decon": [],
-"tier": "Major",
-"kind": "new IP",
-"cat": "games",
-"velocity": {
-"total": 0,
-"w7": 0,
-"prev7": 0,
-"m30": 0,
-"desc": "",
-"pct": 0,
-"ccu": 935
-},
-"yt": null,
-"bili": null,
-"x": null,
-"reddit": null,
-"score": 2.38,
-"novelty": 1.76,
-"surprise": -2.1,
-"mech": 1.23,
-"eng": 2380,
-"curated": false,
-"aaa": false,
-"rating": 0,
-"dropped": false
-},
-{
-"id": "steam_3216520",
-"title": "Sandcastle",
-"alias": "Bubblebird Studio",
-"genre": [
-"Sandbox",
-"Casual",
-"Relaxing"
-],
-"punch": [
-"On a sun-warmed tropical shore, quietly craft a mighty sandcastle"
-],
-"released": "2026-12-15",
-"surfaced": "2026-12-21",
-"platforms": [
-"steam"
-],
-"region": "Global",
-"media": {
-"kind": "mp4",
-"src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3216520/extras/d7dc6bb7dcad73bac5d7b86b941ea2d8.mp4"
-},
-"evidence": [
-{
-"t": "634 playing now",
-"v": "steam"
-}
-],
-"top": {
-"platform": "steam",
-"label": "Steam page · Overwhelmingly Positive",
-"url": "https://store.steampowered.com/app/3216520/"
+"platform": "youtube",
+"label": "EazySpeezy — 917.6k views · 4d ago",
+"url": "https://www.youtube.com/watch?v=NzmCEecgq6Y"
 },
 "more": [],
 "decon": [],
@@ -1752,35 +2200,40 @@
 "m30": 0,
 "desc": "",
 "pct": 0,
-"ccu": 634
+"ccu": 2203
 },
-"yt": null,
+"yt": {
+"n": 15,
+"sum": 2186849,
+"top": "NzmCEecgq6Y",
+"topViews": 917581
+},
 "bili": null,
 "x": null,
 "reddit": null,
-"score": 2.24,
-"novelty": 1.76,
-"surprise": -0.6,
-"mech": 3.03,
-"eng": 2240,
+"score": 9.01,
+"novelty": 1.83,
+"surprise": 5.74,
+"mech": 8.19,
+"eng": 9010,
 "curated": false,
 "aaa": false,
 "rating": 0,
 "dropped": false
 },
 {
-"id": "steam_2870790",
-"title": "Dumpster Gang",
-"alias": "Coyote House Games",
+"id": "steam_5378110",
+"title": "One More Lawn",
+"alias": "Superdou",
 "genre": [
-"Multiplayer",
-"Online Co-Op",
-"Funny"
+"Artificial Intelligence",
+"Casual",
+"Simulation"
 ],
 "punch": [
-"Play as a gang of mischievous raccoons in this chaotic co-op sandbox for"
+"Mow lawns in first person on a beat-up riding mower, solo or online co-o"
 ],
-"released": "2026-12-03",
+"released": "2026-11-12",
 "surfaced": "2026-12-21",
 "platforms": [
 "steam"
@@ -1788,22 +2241,26 @@
 "region": "Global",
 "media": {
 "kind": "mp4",
-"src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2870790/extras/7e76784ac0b40a5fdba051152c19f51d.mp4"
+"src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5378110/extras/2536cefc3844e25420d24def8231e7f7.mp4"
 },
 "evidence": [
 {
-"t": "2.9k playing now",
+"t": "1.3k playing now",
 "v": "steam"
+},
+{
+"t": "15 YouTube clips · 530.1k views · 7d",
+"v": "yt"
 }
 ],
 "top": {
-"platform": "steam",
-"label": "Steam page · Very Positive",
-"url": "https://store.steampowered.com/app/2870790/"
+"platform": "youtube",
+"label": "CaRtOoNz — 203.3k views · 4d ago",
+"url": "https://www.youtube.com/watch?v=0ADjdn-Z9NM"
 },
 "more": [],
 "decon": [],
-"tier": "Major",
+"tier": "Indie",
 "kind": "new IP",
 "cat": "games",
 "velocity": {
@@ -1813,17 +2270,92 @@
 "m30": 0,
 "desc": "",
 "pct": 0,
-"ccu": 2871
+"ccu": 1301
 },
-"yt": null,
+"yt": {
+"n": 15,
+"sum": 530122,
+"top": "0ADjdn-Z9NM",
+"topViews": 203313
+},
 "bili": null,
 "x": null,
 "reddit": null,
-"score": 2.77,
-"novelty": 2.34,
-"surprise": -2.1,
-"mech": 1.93,
-"eng": 2770,
+"score": 8.22,
+"novelty": 1.4,
+"surprise": 5.12,
+"mech": 7.18,
+"eng": 8220,
+"curated": false,
+"aaa": false,
+"rating": 0,
+"dropped": false
+},
+{
+"id": "steam_4183130",
+"title": "WE'RE ALL IN!",
+"alias": "Blast Furnace Games",
+"genre": [
+"Party Game",
+"Gambling",
+"Comedy"
+],
+"punch": [
+"Experience minigame chaos in WE’RE ALL IN!, an online party game for 1-8"
+],
+"released": "2026-11-20",
+"surfaced": "2026-12-21",
+"platforms": [
+"steam"
+],
+"region": "Global",
+"media": {
+"kind": "mp4",
+"src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4183130/extras/d653c6c9a7b32fb093797788f0da2a72.mp4"
+},
+"evidence": [
+{
+"t": "402 playing now",
+"v": "steam"
+},
+{
+"t": "13 YouTube clips · 2.0M views · 7d",
+"v": "yt"
+}
+],
+"top": {
+"platform": "youtube",
+"label": "GameGrumps — 382.5k views · 5d ago",
+"url": "https://www.youtube.com/watch?v=bUPxRGmHj7Q"
+},
+"more": [],
+"decon": [],
+"tier": "Indie",
+"kind": "new IP",
+"cat": "games",
+"velocity": {
+"total": 0,
+"w7": 0,
+"prev7": 0,
+"m30": 0,
+"desc": "",
+"pct": 0,
+"ccu": 402
+},
+"yt": {
+"n": 13,
+"sum": 2022689,
+"top": "bUPxRGmHj7Q",
+"topViews": 382532
+},
+"bili": null,
+"x": null,
+"reddit": null,
+"score": 8.39,
+"novelty": 2.08,
+"surprise": 5.71,
+"mech": 8.46,
+"eng": 8390,
 "curated": false,
 "aaa": false,
 "rating": 0,
@@ -1853,18 +2385,22 @@
 },
 "evidence": [
 {
-"t": "5.8k playing now",
+"t": "5.3k playing now",
 "v": "steam"
+},
+{
+"t": "20 YouTube clips · 1.8M views · 7d",
+"v": "yt"
 }
 ],
 "top": {
-"platform": "steam",
-"label": "Steam page · Very Positive",
-"url": "https://store.steampowered.com/app/3585490/"
+"platform": "youtube",
+"label": "alanzoka — 736.3k views · 1d ago",
+"url": "https://www.youtube.com/watch?v=8SZ71hV2I9M"
 },
 "more": [],
 "decon": [],
-"tier": "Major",
+"tier": "Indie",
 "kind": "new IP",
 "cat": "games",
 "velocity": {
@@ -1874,58 +2410,67 @@
 "m30": 0,
 "desc": "",
 "pct": 0,
-"ccu": 5766
+"ccu": 5323
 },
-"yt": null,
+"yt": {
+"n": 20,
+"sum": 1795365,
+"top": "8SZ71hV2I9M",
+"topViews": 736298
+},
 "bili": null,
 "x": null,
 "reddit": null,
-"score": 3.01,
-"novelty": 2.6,
-"surprise": -2.1,
-"mech": 2.24,
-"eng": 3010,
+"score": 9.24,
+"novelty": 2.48,
+"surprise": 5.65,
+"mech": 8.9,
+"eng": 9240,
 "curated": false,
 "aaa": false,
 "rating": 0,
 "dropped": false
 },
 {
-"id": "steam_5279840",
-"title": "SCRAPSCRAP",
-"alias": "Maison Bap",
+"id": "steam_3216520",
+"title": "Sandcastle",
+"alias": "Bubblebird Studio",
 "genre": [
-"Simulation",
-"Incremental",
-"Exploration"
+"Sandbox",
+"Casual",
+"Relaxing"
 ],
 "punch": [
-"You're a robot that was left behind to clean up all of humanity's trash"
+"On a sun-warmed tropical shore, quietly craft a mighty sandcastle"
 ],
-"released": "2026-12-01",
+"released": "2026-12-15",
 "surfaced": "2026-12-21",
 "platforms": [
 "steam"
 ],
 "region": "Global",
 "media": {
-"kind": "img",
-"src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/header.jpg"
+"kind": "mp4",
+"src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3216520/extras/d7dc6bb7dcad73bac5d7b86b941ea2d8.mp4"
 },
 "evidence": [
 {
-"t": "2.4k playing now",
+"t": "567 playing now",
 "v": "steam"
+},
+{
+"t": "16 YouTube clips · 189.7k views · 7d",
+"v": "yt"
 }
 ],
 "top": {
-"platform": "steam",
-"label": "Steam page · Overwhelmingly Positive",
-"url": "https://store.steampowered.com/app/5279840/"
+"platform": "youtube",
+"label": "Vinesauce: The Full Sauce — 43.3k views · 3d ago",
+"url": "https://www.youtube.com/watch?v=5NQFT1nE2_Q"
 },
 "more": [],
 "decon": [],
-"tier": "Major",
+"tier": "Indie",
 "kind": "new IP",
 "cat": "games",
 "velocity": {
@@ -1935,17 +2480,92 @@
 "m30": 0,
 "desc": "",
 "pct": 0,
-"ccu": 2351
+"ccu": 567
 },
-"yt": null,
+"yt": {
+"n": 16,
+"sum": 189678,
+"top": "5NQFT1nE2_Q",
+"topViews": 43288
+},
 "bili": null,
 "x": null,
 "reddit": null,
-"score": 2.7,
-"novelty": 1.96,
-"surprise": -2.1,
-"mech": 1.47,
-"eng": 2700,
+"score": 7.48,
+"novelty": 1.61,
+"surprise": 4.68,
+"mech": 7.08,
+"eng": 7480,
+"curated": false,
+"aaa": false,
+"rating": 0,
+"dropped": false
+},
+{
+"id": "steam_4824220",
+"title": "Meltdown Crew",
+"alias": "Meltdown Games",
+"genre": [
+"Multiplayer",
+"Online Co-Op",
+"Simulation"
+],
+"punch": [
+"Run a barely-stable nuclear reactor with your friends in this online co-"
+],
+"released": "2026-12-10",
+"surfaced": "2026-12-21",
+"platforms": [
+"steam"
+],
+"region": "Global",
+"media": {
+"kind": "mp4",
+"src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4824220/extras/701494d95b52435a6a8f9cde4762b29f.mp4"
+},
+"evidence": [
+{
+"t": "922 playing now",
+"v": "steam"
+},
+{
+"t": "14 YouTube clips · 281.1k views · 7d",
+"v": "yt"
+}
+],
+"top": {
+"platform": "youtube",
+"label": "Camodo Gaming — 87.3k views · 2d ago",
+"url": "https://www.youtube.com/watch?v=E9ozJukMbKE"
+},
+"more": [],
+"decon": [],
+"tier": "Indie",
+"kind": "new IP",
+"cat": "games",
+"velocity": {
+"total": 0,
+"w7": 0,
+"prev7": 0,
+"m30": 0,
+"desc": "",
+"pct": 0,
+"ccu": 922
+},
+"yt": {
+"n": 14,
+"sum": 281148,
+"top": "E9ozJukMbKE",
+"topViews": 87284
+},
+"bili": null,
+"x": null,
+"reddit": null,
+"score": 7.82,
+"novelty": 1.94,
+"surprise": 4.85,
+"mech": 7.61,
+"eng": 7820,
 "curated": false,
 "aaa": false,
 "rating": 0,
@@ -1975,136 +2595,18 @@
 },
 "evidence": [
 {
-"t": "2.8k playing now",
+"t": "2.3k playing now",
 "v": "steam"
+},
+{
+"t": "15 YouTube clips · 314.5k views · 7d",
+"v": "yt"
 }
 ],
 "top": {
-"platform": "steam",
-"label": "Steam page · Very Positive",
-"url": "https://store.steampowered.com/app/5527800/"
-},
-"more": [],
-"decon": [],
-"tier": "Major",
-"kind": "new IP",
-"cat": "games",
-"velocity": {
-"total": 0,
-"w7": 0,
-"prev7": 0,
-"m30": 0,
-"desc": "",
-"pct": 0,
-"ccu": 2805
-},
-"yt": null,
-"bili": null,
-"x": null,
-"reddit": null,
-"score": 2.76,
-"novelty": 1.92,
-"surprise": -2.1,
-"mech": 1.42,
-"eng": 2760,
-"curated": false,
-"aaa": false,
-"rating": 0,
-"dropped": false
-},
-{
-"id": "steam_5575420",
-"title": "Put Out The Sun",
-"alias": "BchaoStudio",
-"genre": [
-"Incremental",
-"Automation",
-"Co-op"
-],
-"punch": [
-"Put Out The Sun is a co-op incremental game about one ridiculous job: ex"
-],
-"released": "2026-12-09",
-"surfaced": "2026-12-21",
-"platforms": [
-"steam"
-],
-"region": "Global",
-"media": {
-"kind": "img",
-"src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5575420/header.jpg"
-},
-"evidence": [
-{
-"t": "908 playing now",
-"v": "steam"
-}
-],
-"top": {
-"platform": "steam",
-"label": "Steam page · Very Positive",
-"url": "https://store.steampowered.com/app/5575420/"
-},
-"more": [],
-"decon": [],
-"tier": "Major",
-"kind": "new IP",
-"cat": "games",
-"velocity": {
-"total": 0,
-"w7": 0,
-"prev7": 0,
-"m30": 0,
-"desc": "",
-"pct": 0,
-"ccu": 908
-},
-"yt": null,
-"bili": null,
-"x": null,
-"reddit": null,
-"score": 2.37,
-"novelty": 2.38,
-"surprise": -2.1,
-"mech": 1.98,
-"eng": 2370,
-"curated": false,
-"aaa": false,
-"rating": 0,
-"dropped": false
-},
-{
-"id": "steam_5152560",
-"title": "Quadrillion Carrots",
-"alias": "TryMyGames",
-"genre": [
-"Incremental",
-"Collectathon",
-"First-Person"
-],
-"punch": [
-"🥕Harvest an absurd number of carrots in a first-person incremental game"
-],
-"released": "2026-12-03",
-"surfaced": "2026-12-21",
-"platforms": [
-"steam"
-],
-"region": "Global",
-"media": {
-"kind": "mp4",
-"src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5152560/extras/c712968882a126ebd18fb89462bf60e6.mp4"
-},
-"evidence": [
-{
-"t": "3.3k playing now",
-"v": "steam"
-}
-],
-"top": {
-"platform": "steam",
-"label": "Steam page · Very Positive",
-"url": "https://store.steampowered.com/app/5152560/"
+"platform": "youtube",
+"label": "本阿弥あずさ / Azusa Honami — 130.6k views · Streamed 10h ago",
+"url": "https://www.youtube.com/watch?v=1Yph3txyKAM"
 },
 "more": [],
 "decon": [],
@@ -2118,17 +2620,232 @@
 "m30": 0,
 "desc": "",
 "pct": 0,
-"ccu": 3309
+"ccu": 2309
 },
-"yt": null,
+"yt": {
+"n": 15,
+"sum": 314520,
+"top": "1Yph3txyKAM",
+"topViews": 130628
+},
 "bili": null,
 "x": null,
 "reddit": null,
-"score": 2.82,
-"novelty": 1.86,
-"surprise": -0.6,
-"mech": 3.15,
-"eng": 2820,
+"score": 8.19,
+"novelty": 1.89,
+"surprise": 4.9,
+"mech": 7.59,
+"eng": 8189,
+"curated": false,
+"aaa": false,
+"rating": 0,
+"dropped": false
+},
+{
+"id": "steam_5610820",
+"title": "Street League Football",
+"alias": "Hues House",
+"genre": [
+"Sports",
+"Football (American)",
+"PvP"
+],
+"punch": [
+"Physics street football"
+],
+"released": "2026-12-08",
+"surfaced": "2026-12-21",
+"platforms": [
+"steam"
+],
+"region": "Global",
+"media": {
+"kind": "yt",
+"id": "a2qSdUh--kA"
+},
+"evidence": [
+{
+"t": "1.1k playing now",
+"v": "steam"
+},
+{
+"t": "15 YouTube clips · 70.7k views · 7d",
+"v": "yt"
+}
+],
+"top": {
+"platform": "youtube",
+"label": "Haze Glaze — 21.9k views · 3d ago",
+"url": "https://www.youtube.com/watch?v=a2qSdUh--kA"
+},
+"more": [],
+"decon": [],
+"tier": "Indie",
+"kind": "new IP",
+"cat": "games",
+"velocity": {
+"total": 0,
+"w7": 0,
+"prev7": 0,
+"m30": 0,
+"desc": "",
+"pct": 0,
+"ccu": 1092
+},
+"yt": {
+"n": 15,
+"sum": 70666,
+"top": "a2qSdUh--kA",
+"topViews": 21918
+},
+"bili": null,
+"x": null,
+"reddit": null,
+"score": 7.28,
+"novelty": 2.48,
+"surprise": 4.25,
+"mech": 7.78,
+"eng": 7280,
+"curated": false,
+"aaa": false,
+"rating": 0,
+"dropped": false
+},
+{
+"id": "steam_3687090",
+"title": "Dice Hoarder",
+"alias": "DieCorp Games",
+"genre": [
+"Casual",
+"Organizing",
+"Relaxing"
+],
+"punch": [
+"Dice Hoarder is a cozy organizing game where you restock a mysterious di"
+],
+"released": "2026-11-13",
+"surfaced": "2026-12-21",
+"platforms": [
+"steam"
+],
+"region": "Global",
+"media": {
+"kind": "mp4",
+"src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3687090/extras/0c59f750642707623f1ca1b2a993283b.mp4"
+},
+"evidence": [
+{
+"t": "1.8k playing now",
+"v": "steam"
+},
+{
+"t": "14 YouTube clips · 10.4k views · 7d",
+"v": "yt"
+}
+],
+"top": {
+"platform": "youtube",
+"label": "BlackPommes🌿  — 5.5k views · 4d ago",
+"url": "https://www.youtube.com/watch?v=uu5TYmsim3c"
+},
+"more": [],
+"decon": [],
+"tier": "Indie",
+"kind": "new IP",
+"cat": "games",
+"velocity": {
+"total": 0,
+"w7": 0,
+"prev7": 0,
+"m30": 0,
+"desc": "",
+"pct": 0,
+"ccu": 1771
+},
+"yt": {
+"n": 14,
+"sum": 10441,
+"top": "uu5TYmsim3c",
+"topViews": 5523
+},
+"bili": null,
+"x": null,
+"reddit": null,
+"score": 6.62,
+"novelty": 1.65,
+"surprise": 3.42,
+"mech": 6.12,
+"eng": 6620,
+"curated": false,
+"aaa": false,
+"rating": 0,
+"dropped": false
+},
+{
+"id": "steam_4314170",
+"title": "Jibbers",
+"alias": "Off-Balance Interactive",
+"genre": [
+"Simulation",
+"Sports",
+"Skiing"
+],
+"punch": [
+"Physics-driven ski game with fully simulated bodies and flexible skis"
+],
+"released": "2026-12-06",
+"surfaced": "2026-12-21",
+"platforms": [
+"steam"
+],
+"region": "Global",
+"media": {
+"kind": "yt",
+"id": "2uUL_v29pzE"
+},
+"evidence": [
+{
+"t": "1.0k playing now",
+"v": "steam"
+},
+{
+"t": "16 YouTube clips · 126.8k views · 7d",
+"v": "yt"
+}
+],
+"top": {
+"platform": "youtube",
+"label": "Jimmy Cruck — 26.8k views · 5d ago",
+"url": "https://www.youtube.com/watch?v=2uUL_v29pzE"
+},
+"more": [],
+"decon": [],
+"tier": "Indie",
+"kind": "new IP",
+"cat": "games",
+"velocity": {
+"total": 0,
+"w7": 0,
+"prev7": 0,
+"m30": 0,
+"desc": "",
+"pct": 0,
+"ccu": 1028
+},
+"yt": {
+"n": 16,
+"sum": 126845,
+"top": "2uUL_v29pzE",
+"topViews": 26838
+},
+"bili": null,
+"x": null,
+"reddit": null,
+"score": 7.51,
+"novelty": 2.2,
+"surprise": 4.5,
+"mech": 7.64,
+"eng": 7510,
 "curated": false,
 "aaa": false,
 "rating": 0,
@@ -2158,18 +2875,22 @@
 },
 "evidence": [
 {
-"t": "530 playing now",
+"t": "413 playing now",
 "v": "steam"
+},
+{
+"t": "13 YouTube clips · 237.5k views · 7d",
+"v": "yt"
 }
 ],
 "top": {
-"platform": "steam",
-"label": "Steam page · Mostly Positive",
-"url": "https://store.steampowered.com/app/3161310/"
+"platform": "youtube",
+"label": "WorstPremadeEver — 226.0k views · 5d ago",
+"url": "https://www.youtube.com/watch?v=xuGUXcBrnRE"
 },
 "more": [],
 "decon": [],
-"tier": "Major",
+"tier": "Indie",
 "kind": "new IP",
 "cat": "games",
 "velocity": {
@@ -2179,17 +2900,162 @@
 "m30": 0,
 "desc": "",
 "pct": 0,
-"ccu": 530
+"ccu": 413
 },
-"yt": null,
+"yt": {
+"n": 13,
+"sum": 237511,
+"top": "xuGUXcBrnRE",
+"topViews": 225970
+},
 "bili": null,
 "x": null,
 "reddit": null,
-"score": 2.18,
+"score": 7.47,
 "novelty": 2.02,
-"surprise": -2.1,
-"mech": 1.54,
-"eng": 2180,
+"surprise": 4.78,
+"mech": 7.65,
+"eng": 7470,
+"curated": false,
+"aaa": false,
+"rating": 0,
+"dropped": false
+},
+{
+"id": "steam_5460910",
+"title": "Mayday Airways",
+"alias": "Lyngo Games",
+"genre": [
+"Multiplayer",
+"Online Co-Op",
+"Co-op"
+],
+"punch": [
+"Run a tiny, falling-apart airline solo or in co-op with up to 4 players"
+],
+"released": "2026-12-01",
+"surfaced": "2026-12-21",
+"platforms": [
+"steam"
+],
+"region": "Global",
+"media": {
+"kind": "mp4",
+"src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5460910/extras/5bdd9bcf7fd7490459ba6b8cdeb72926.mp4"
+},
+"evidence": [
+{
+"t": "865 playing now",
+"v": "steam"
+},
+{
+"t": "15 YouTube clips · 716.3k views · 7d",
+"v": "yt"
+}
+],
+"top": {
+"platform": "youtube",
+"label": "SpyCakes — 152.8k views · 5d ago",
+"url": "https://www.youtube.com/watch?v=oXpibWxD7ic"
+},
+"more": [],
+"decon": [],
+"tier": "Indie",
+"kind": "new IP",
+"cat": "games",
+"velocity": {
+"total": 0,
+"w7": 0,
+"prev7": 0,
+"m30": 0,
+"desc": "",
+"pct": 0,
+"ccu": 865
+},
+"yt": {
+"n": 15,
+"sum": 716294,
+"top": "oXpibWxD7ic",
+"topViews": 152811
+},
+"bili": null,
+"x": null,
+"reddit": null,
+"score": 8.21,
+"novelty": 1.72,
+"surprise": 5.26,
+"mech": 7.67,
+"eng": 8210,
+"curated": false,
+"aaa": false,
+"rating": 0,
+"dropped": false
+},
+{
+"id": "steam_5152560",
+"title": "Quadrillion Carrots",
+"alias": "TryMyGames",
+"genre": [
+"Incremental",
+"Collectathon",
+"First-Person"
+],
+"punch": [
+"🥕Harvest an absurd number of carrots in a first-person incremental game"
+],
+"released": "2026-12-03",
+"surfaced": "2026-12-21",
+"platforms": [
+"steam"
+],
+"region": "Global",
+"media": {
+"kind": "mp4",
+"src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5152560/extras/c712968882a126ebd18fb89462bf60e6.mp4"
+},
+"evidence": [
+{
+"t": "2.8k playing now",
+"v": "steam"
+},
+{
+"t": "13 YouTube clips · 1.8M views · 7d",
+"v": "yt"
+}
+],
+"top": {
+"platform": "youtube",
+"label": "YouTube지누 — 489.9k views · 2d ago",
+"url": "https://www.youtube.com/watch?v=ua3w3gc9wa8"
+},
+"more": [],
+"decon": [],
+"tier": "Indie",
+"kind": "new IP",
+"cat": "games",
+"velocity": {
+"total": 0,
+"w7": 0,
+"prev7": 0,
+"m30": 0,
+"desc": "",
+"pct": 0,
+"ccu": 2826
+},
+"yt": {
+"n": 13,
+"sum": 1822724,
+"top": "ua3w3gc9wa8",
+"topViews": 489918
+},
+"bili": null,
+"x": null,
+"reddit": null,
+"score": 9.02,
+"novelty": 1.77,
+"surprise": 5.66,
+"mech": 8.05,
+"eng": 9020,
 "curated": false,
 "aaa": false,
 "rating": 0,
@@ -2219,18 +3085,22 @@
 },
 "evidence": [
 {
-"t": "3.6k playing now",
+"t": "2.7k playing now",
 "v": "steam"
+},
+{
+"t": "13 YouTube clips · 558.8k views · 7d",
+"v": "yt"
 }
 ],
 "top": {
-"platform": "steam",
-"label": "Steam page · Very Positive",
-"url": "https://store.steampowered.com/app/5427110/"
+"platform": "youtube",
+"label": "DangerouslyFunny — 120.7k views · 21h ago",
+"url": "https://www.youtube.com/watch?v=nJKkKrOHDkk"
 },
 "more": [],
 "decon": [],
-"tier": "Major",
+"tier": "Indie",
 "kind": "new IP",
 "cat": "games",
 "velocity": {
@@ -2240,17 +3110,433 @@
 "m30": 0,
 "desc": "",
 "pct": 0,
-"ccu": 3558
+"ccu": 2690
+},
+"yt": {
+"n": 13,
+"sum": 558841,
+"top": "nJKkKrOHDkk",
+"topViews": 120666
+},
+"bili": null,
+"x": null,
+"reddit": null,
+"score": 8.49,
+"novelty": 2.11,
+"surprise": 5.15,
+"mech": 8.05,
+"eng": 8490,
+"curated": false,
+"aaa": false,
+"rating": 0,
+"dropped": false
+},
+{
+"id": "steam_5575420",
+"title": "Put Out The Sun",
+"alias": "BchaoStudio",
+"genre": [
+"Incremental",
+"Automation",
+"Co-op"
+],
+"punch": [
+"Put Out The Sun is a co-op incremental game about one ridiculous job: ex"
+],
+"released": "2026-12-09",
+"surfaced": "2026-12-21",
+"platforms": [
+"steam"
+],
+"region": "Global",
+"media": {
+"kind": "yt",
+"id": "ul97ozVk7uM"
+},
+"evidence": [
+{
+"t": "767 playing now",
+"v": "steam"
+},
+{
+"t": "14 YouTube clips · 2.3M views · 7d",
+"v": "yt"
+}
+],
+"top": {
+"platform": "youtube",
+"label": "Tyler & Snowi — 925.2k views · 1d ago",
+"url": "https://www.youtube.com/watch?v=ul97ozVk7uM"
+},
+"more": [],
+"decon": [],
+"tier": "Indie",
+"kind": "new IP",
+"cat": "games",
+"velocity": {
+"total": 0,
+"w7": 0,
+"prev7": 0,
+"m30": 0,
+"desc": "",
+"pct": 0,
+"ccu": 767
+},
+"yt": {
+"n": 14,
+"sum": 2259564,
+"top": "ul97ozVk7uM",
+"topViews": 925245
+},
+"bili": null,
+"x": null,
+"reddit": null,
+"score": 8.66,
+"novelty": 2.34,
+"surprise": 5.75,
+"mech": 8.81,
+"eng": 8660,
+"curated": false,
+"aaa": false,
+"rating": 0,
+"dropped": false
+},
+{
+"id": "steam_5618230",
+"title": "SNOWBALLZ",
+"alias": "MOROZ GAMES",
+"genre": [
+"Multiplayer",
+"Party Game",
+"Funny"
+],
+"punch": [
+"Snowball fights with your friends — online, loud and completely ridiculo"
+],
+"released": "2026-12-10",
+"surfaced": "2026-12-21",
+"platforms": [
+"steam"
+],
+"region": "Global",
+"media": {
+"kind": "mp4",
+"src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5618230/extras/056e509ba3c25408b14c9c276d253a3f.mp4"
+},
+"evidence": [
+{
+"t": "155 playing now",
+"v": "steam"
+},
+{
+"t": "14 YouTube clips · 129.5k views · 7d",
+"v": "yt"
+}
+],
+"top": {
+"platform": "youtube",
+"label": "Souzones — 66.4k views · 6d ago",
+"url": "https://www.youtube.com/watch?v=kK9gztv8oAk"
+},
+"more": [],
+"decon": [],
+"tier": "Indie",
+"kind": "new IP",
+"cat": "games",
+"velocity": {
+"total": 0,
+"w7": 0,
+"prev7": 0,
+"m30": 0,
+"desc": "",
+"pct": 0,
+"ccu": 155
+},
+"yt": {
+"n": 14,
+"sum": 129527,
+"top": "kK9gztv8oAk",
+"topViews": 66435
+},
+"bili": null,
+"x": null,
+"reddit": null,
+"score": 6.87,
+"novelty": 1.94,
+"surprise": 4.51,
+"mech": 7.34,
+"eng": 6870,
+"curated": false,
+"aaa": false,
+"rating": 0,
+"dropped": false
+},
+{
+"id": "steam_3188660",
+"title": "Motocross The Game",
+"alias": "Virtual MX Studios",
+"genre": [
+"Motocross",
+"Racing",
+"Simulation"
+],
+"punch": [
+"A hyper-realistic motocross simulator built by riders, for riders"
+],
+"released": "2026-11-16",
+"surfaced": "2026-12-21",
+"platforms": [
+"steam"
+],
+"region": "Global",
+"media": {
+"kind": "mp4",
+"src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3188660/extras/aac112365255f0b53e8278e2c6218953.mp4"
+},
+"evidence": [
+{
+"t": "389 playing now",
+"v": "steam"
+},
+{
+"t": "14 YouTube clips · 195.9k views · 7d",
+"v": "yt"
+}
+],
+"top": {
+"platform": "youtube",
+"label": "BIG JUUG ≛ — 81.4k views · Streamed 4d ago",
+"url": "https://www.youtube.com/watch?v=z4SqQHcwErI"
+},
+"more": [],
+"decon": [],
+"tier": "Indie",
+"kind": "new IP",
+"cat": "games",
+"velocity": {
+"total": 0,
+"w7": 0,
+"prev7": 0,
+"m30": 0,
+"desc": "",
+"pct": 0,
+"ccu": 389
+},
+"yt": {
+"n": 14,
+"sum": 195883,
+"top": "z4SqQHcwErI",
+"topViews": 81371
+},
+"bili": null,
+"x": null,
+"reddit": null,
+"score": 7.36,
+"novelty": 1.8,
+"surprise": 4.69,
+"mech": 7.31,
+"eng": 7360,
+"curated": false,
+"aaa": false,
+"rating": 0,
+"dropped": false
+},
+{
+"id": "steam_5589520",
+"title": "50 Trillion Grains Of Sand",
+"alias": "Shy Gekko",
+"genre": [
+"Incremental",
+"Simulation",
+"Mining"
+],
+"punch": [
+"Dig through 50 trillion grains of sand in a first-person incremental dig"
+],
+"released": "2026-12-16",
+"surfaced": "2026-12-21",
+"platforms": [
+"steam"
+],
+"region": "Global",
+"media": {
+"kind": "mp4",
+"src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5589520/extras/0e99a263c20780c121910ea20ca0d2d6.mp4"
+},
+"evidence": [
+{
+"t": "452 playing now",
+"v": "steam"
+},
+{
+"t": "17 YouTube clips · 572.1k views · 7d",
+"v": "yt"
+}
+],
+"top": {
+"platform": "youtube",
+"label": "Skoottie — 146.7k views · Streamed 4d ago",
+"url": "https://www.youtube.com/watch?v=Queoqk52r88"
+},
+"more": [],
+"decon": [],
+"tier": "Indie",
+"kind": "new IP",
+"cat": "games",
+"velocity": {
+"total": 0,
+"w7": 0,
+"prev7": 0,
+"m30": 0,
+"desc": "",
+"pct": 0,
+"ccu": 452
+},
+"yt": {
+"n": 17,
+"sum": 572104,
+"top": "Queoqk52r88",
+"topViews": 146683
+},
+"bili": null,
+"x": null,
+"reddit": null,
+"score": 7.88,
+"novelty": 1.83,
+"surprise": 5.16,
+"mech": 7.72,
+"eng": 7880,
+"curated": false,
+"aaa": false,
+"rating": 0,
+"dropped": false
+},
+{
+"id": "steam_4876650",
+"title": "Never Sort By Color",
+"alias": "Bryan Livingston",
+"genre": [
+"Simulation",
+"Relaxing",
+"Organizing"
+],
+"punch": [
+"Somewhere under that mountain of bricks is your floor"
+],
+"released": "2026-11-10",
+"surfaced": "2026-12-21",
+"platforms": [
+"steam"
+],
+"region": "Global",
+"media": {
+"kind": "img",
+"src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4876650/header.jpg"
+},
+"evidence": [
+{
+"t": "595 playing now",
+"v": "steam"
+}
+],
+"top": {
+"platform": "steam",
+"label": "Steam page · Very Positive",
+"url": "https://store.steampowered.com/app/4876650/"
+},
+"more": [],
+"decon": [],
+"tier": "Indie",
+"kind": "new IP",
+"cat": "games",
+"velocity": {
+"total": 0,
+"w7": 0,
+"prev7": 0,
+"m30": 0,
+"desc": "",
+"pct": 0,
+"ccu": 595
 },
 "yt": null,
 "bili": null,
 "x": null,
 "reddit": null,
-"score": 2.84,
-"novelty": 2.26,
-"surprise": -2.1,
-"mech": 1.83,
-"eng": 2840,
+"score": 2.22,
+"novelty": 1.62,
+"surprise": -0.6,
+"mech": 2.86,
+"eng": 2220,
+"curated": false,
+"aaa": false,
+"rating": 0,
+"dropped": false
+},
+{
+"id": "steam_4253570",
+"title": "Reshine",
+"alias": "Quite OK Games",
+"genre": [
+"Cleaning",
+"Relaxing",
+"Casual"
+],
+"punch": [
+"Gently restore old objects by cleaning away layers of dust, rust, and ti"
+],
+"released": "2026-11-26",
+"surfaced": "2026-12-21",
+"platforms": [
+"steam"
+],
+"region": "Global",
+"media": {
+"kind": "mp4",
+"src": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4253570/extras/bfb54212056424529a190079af1f23ef.mp4"
+},
+"evidence": [
+{
+"t": "440 playing now",
+"v": "steam"
+},
+{
+"t": "17 YouTube clips · 133.5k views · 7d",
+"v": "yt"
+}
+],
+"top": {
+"platform": "youtube",
+"label": "壱百満天原サロメ / Hyakumantenbara Salome — 112.1k views · Streamed 3d ago",
+"url": "https://www.youtube.com/watch?v=2J1pLnLH0QY"
+},
+"more": [],
+"decon": [],
+"tier": "Indie",
+"kind": "new IP",
+"cat": "games",
+"velocity": {
+"total": 0,
+"w7": 0,
+"prev7": 0,
+"m30": 0,
+"desc": "",
+"pct": 0,
+"ccu": 440
+},
+"yt": {
+"n": 17,
+"sum": 133473,
+"top": "2J1pLnLH0QY",
+"topViews": 112115
+},
+"bili": null,
+"x": null,
+"reddit": null,
+"score": 7.24,
+"novelty": 1.71,
+"surprise": 4.53,
+"mech": 7.08,
+"eng": 7240,
 "curated": false,
 "aaa": false,
 "rating": 0,
