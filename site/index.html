@@ -70,6 +70,7 @@ table.thr{width:100%;border-collapse:collapse;font-size:13.5px;margin-top:4px}ta
 .foot{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 14px;border-top:1px solid var(--line);font-size:13px;color:var(--ink-3)}
 .foot .top{display:flex;align-items:center;gap:8px;color:var(--ink);text-decoration:none;font-weight:600;min-width:0}.foot .top span.t{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.foot .top:hover span.t{text-decoration:underline}.foot .top .pl{flex:none}
 .foot button{color:var(--ink-2);font-weight:600;flex:none}
+.foot .store{display:flex;align-items:center;gap:6px;flex:none;color:var(--ink);font-weight:600;text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:3px 10px 3px 4px;font-size:12.5px}.foot .store:hover{border-color:var(--ink-3);background:var(--panel)}
 .srcs{display:none;padding:0 14px 12px;font-size:13px}.srcs.open{display:block}.srcs a{display:block;padding:4px 0;color:var(--ink-2);text-decoration:none;word-break:break-all}.srcs a:hover{color:var(--ink);text-decoration:underline}
 .sentinel{grid-column:1/-1;text-align:center;color:var(--ink-3);padding:26px;font-size:13px}
 .empty{padding:60px 20px;text-align:center;color:var(--ink-2)}.empty b{display:block;color:var(--ink);font-size:18px;margin-bottom:6px}
@@ -176,8 +177,21 @@ function mediaHTML(c){
 }
 function placeholderHTML(c){const k=(c.media||{}).kind;return `<span class="ph ${k==="bili"?"bili":""}">${esc(c.title.slice(0,2))}</span>`}
 
+function storeLink(c){
+  if(/^cluster_/.test(c.id)) return null; // a cluster has several member pages, not one
+  const m=String(c.id).match(/^steam_(\d+)$/);
+  if(m) return {url:"https://store.steampowered.com/app/"+m[1]+"/",p:"steam",label:"Steam"};
+  for(const [,u] of (c.more||[])){
+    if(/store\.steampowered\.com\/app\//.test(u)) return {url:u,p:"steam",label:"Steam"};
+    if(/roblox\.com\/games\//.test(u)) return {url:u,p:"roblox",label:"Roblox"};
+    if(/\bitch\.io\//.test(u)&&!/itch\.io\/blog/.test(u)) return {url:u,p:"itch",label:"itch.io"};
+    if(/apps\.apple\.com|play\.google\.com/.test(u)) return {url:u,p:"mobile",label:"Store"};
+  }
+  if(c.top&&/roblox\.com\/games\//.test(c.top.url)) return {url:c.top.url,p:"roblox",label:"Roblox"};
+  return null;
+}
 function card(c){
-  const starred=state.stars.has(c.id);
+  const starred=state.stars.has(c.id);const st=storeLink(c);
   return `<article class="card ${starred?"starred":""}" data-id="${c.id}">
   <div class="hero" data-hero="${c.id}">${placeholderHTML(c)}
     <span class="plats">${c.platforms.map(p=>`<span class="pl ${p}" title="${PLATNAME[p]||p}">${PLAT[p]||"?"}</span>`).join("")}</span>
@@ -194,6 +208,7 @@ function card(c){
   </div>
   <div class="foot">
     <a class="top" href="${c.top.url}" target="_blank" rel="noopener"><span class="pl ${c.top.platform}">${PLAT[c.top.platform]||"↗"}</span><span class="t">Top post: ${esc(c.top.label)}</span></a>
+    ${st?`<a class="store" href="${st.url}" target="_blank" rel="noopener" title="Open the game's ${st.label} page"><span class="pl ${st.p}">${PLAT[st.p]||"↗"}</span><span>${st.label}</span></a>`:""}
     ${c.more&&c.more.length?`<button data-src="${c.id}">${state.open.has(c.id)?"less":"+"+c.more.length}</button>`:""}
   </div>
   <div class="srcs ${state.open.has(c.id)?"open":""}">${(c.more||[]).map(([n,u])=>`<a href="${u}" target="_blank" rel="noopener">${esc(n)}</a>`).join("")}</div>
